@@ -111,11 +111,11 @@ function renderMembers(data, containerId, defaultRole, showJoinLab = false) {
                 ${primaryLink
             ? `<a href="${primaryLink}" target="_blank" class="block group mb-3">
                          <div class="overflow-hidden rounded-full w-32 h-32 border-4 border-white shadow-md transition-transform group-hover:scale-105">
-                            <img loading="lazy" src="${getImg(member.img)}" onerror="this.src='${getImg('img/member_images/Dashlab_logo.jpg')}'" alt="${member.name}" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="${webImg(member.img)}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(member.img)}'}else{this.onerror=null;this.src='${getImg('img/dash_logo/Dashlab_logo.jpg')}'}" alt="${member.name}" class="w-full h-full object-cover">
                          </div>
                        </a>`
             : `<div class="overflow-hidden rounded-full w-32 h-32 mb-3 border-4 border-white shadow-md">
-                         <img loading="lazy" src="${getImg(member.img)}" onerror="this.src='${getImg('img/member_images/Dashlab_logo.jpg')}'" alt="${member.name}" class="w-full h-full object-cover">
+                         <img loading="lazy" decoding="async" src="${webImg(member.img)}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(member.img)}'}else{this.onerror=null;this.src='${getImg('img/dash_logo/Dashlab_logo.jpg')}'}" alt="${member.name}" class="w-full h-full object-cover">
                        </div>`
         }
                 
@@ -195,11 +195,11 @@ function renderIndustryMembers(data, containerId) {
                 ${member.link
             ? `<a href="${member.link}" target="_blank" class="block group mb-4">
                          <div class="overflow-hidden rounded-full w-28 h-28 border-4 border-white shadow-lg transition-transform group-hover:scale-105">
-                            <img loading="lazy" src="${getImg(member.img)}" onerror="this.src='${getImg('img/member_images/Dashlab_logo.jpg')}'" alt="${member.name}" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="${webImg(member.img)}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(member.img)}'}else{this.onerror=null;this.src='${getImg('img/dash_logo/Dashlab_logo.jpg')}'}" alt="${member.name}" class="w-full h-full object-cover">
                          </div>
                        </a>`
             : `<div class="overflow-hidden rounded-full w-28 h-28 mb-4 border-4 border-white shadow-lg">
-                         <img loading="lazy" src="${getImg(member.img)}" onerror="this.src='${getImg('img/member_images/Dashlab_logo.jpg')}'" alt="${member.name}" class="w-full h-full object-cover">
+                         <img loading="lazy" decoding="async" src="${webImg(member.img)}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(member.img)}'}else{this.onerror=null;this.src='${getImg('img/dash_logo/Dashlab_logo.jpg')}'}" alt="${member.name}" class="w-full h-full object-cover">
                        </div>`
         }
                 

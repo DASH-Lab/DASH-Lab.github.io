@@ -45,11 +45,11 @@ function renderHerofacePage() {
                 ${description}
             </p>
             <div class="text-center mb-10">
-                <img loading="lazy" src="${getImg(herofaceProjectInfo.mainImage)}" 
+                <img loading="lazy" decoding="async" src="${webImg(herofaceProjectInfo.mainImage)}" 
                      alt="Main Project Image" 
                      class="max-w-full h-auto rounded-lg shadow-xl mx-auto clickable-image" 
-                     onclick="enlargeImage(this.src)" 
-                     onerror="this.style.display='none'"/>
+                     onclick="enlargeImage('${getImg(herofaceProjectInfo.mainImage)}')" 
+                     onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(herofaceProjectInfo.mainImage)}'}else{this.onerror=null;this.style.display='none'}"/>
                 ${herofaceProjectInfo.mainImageCaption ? `<p class="text-sm text-gray-500 mt-2">${herofaceProjectInfo.mainImageCaption}</p>` : ''}
             </div>
         `;
@@ -63,11 +63,11 @@ function renderHerofacePage() {
                 <p class="text-xl font-bold pb-4 text-center text-gray-800">${method.title}</p>
                 <div class="flex justify-center items-center h-64 bg-gray-50 rounded-md">
                     <!-- Images are contained to prevent cropping diagrams -->
-                    <img src="${getImg(method.img)}" 
+                    <img decoding="async" src="${webImg(method.img)}" 
                          alt="${method.title} Diagram" 
                          class="h-full max-w-[95%] object-contain object-center clickable-image hover:scale-105 transition-transform cursor-pointer" 
-                         onclick="enlargeImage(this.src)" 
-                         onerror="this.src=''"/>
+                         onclick="enlargeImage('${getImg(method.img)}')" 
+                         onerror="${webImgFallback(method.img)}"/>
                 </div>
             </div>
         `).join('');
@@ -106,10 +106,11 @@ function renderHerofacePage() {
             <!-- Extra Image in a Box Container -->
             <div class="mt-8 max-w-3xl mx-auto">
                 <div class="bg-white p-4 rounded-lg shadow-sm border border-gray-200">
-                    <img loading="lazy" src="${getImg(herofaceMedia.extraImage)}" 
+                    <img loading="lazy" decoding="async" src="${webImg(herofaceMedia.extraImage)}" 
                          alt="Additional Project Image" 
                          class="w-full h-64 md:h-96 object-cover object-top rounded-lg clickable-image cursor-pointer hover:opacity-95 transition-opacity" 
-                         onclick="enlargeImage(this.src)" />
+                         onclick="enlargeImage('${getImg(herofaceMedia.extraImage)}')" 
+                         onerror="${webImgFallback(herofaceMedia.extraImage)}" />
                     <p class="text-xs text-gray-400 mt-2 text-center"><i class="fas fa-search-plus mr-1"></i>${(typeof DashI18n !== 'undefined') ? DashI18n.t('common.clickEnlarge') : 'Click to enlarge'}</p>
                 </div>
             </div>
@@ -122,10 +123,10 @@ function renderHerofacePage() {
         partnersContainer.innerHTML = herofaceParticipants.map(participant => `
             <!-- UPDATED: w-auto allows them to sit side-by-side on mobile. Reduced padding. -->
             <div class="text-center w-auto px-2 sm:px-0">
-                <img src="${getImg(participant.img)}" 
+                <img decoding="async" src="${webImg(participant.img)}" 
                      alt="${participant.name}" 
                      class="h-14 sm:h-24 w-auto max-w-[100px] sm:max-w-[180px] object-contain mx-auto transition-all duration-300 hover:scale-105" 
-                     onerror="this.style.display='none'"/>
+                     onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${getImg(participant.img)}'}else{this.onerror=null;this.style.display='none'}"/>
             </div>
         `).join('');
     }

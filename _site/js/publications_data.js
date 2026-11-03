@@ -1,5 +1,77 @@
 const PUBLICATIONS_DATA_LOCAL = [
     {
+        "title": "Weighted Contrastive Learning for Robust Audio-Visual Deepfake Detection",
+        "authors": [
+            "Muhammad Shahid Muneer",
+            "Chan Park",
+            "Minh Binh Le",
+            "Simon S. Woo"
+        ],
+        "venue_full": "The 20th ACM International Conference on Web Search and Data Mining",
+        "venue": "WSDM",
+        "track": "Main Paper",
+        "presentationType": null,
+        "Factor": [
+            "BK Computer Science IF=",
+            3
+        ],
+        "year": 2027,
+        "links": {
+            "conf": "https://www.wsdm-conference.org/2027/index.html"
+        },
+        "img": "/img/Publications/2026-WSDM-Shahid.png",
+        "abstract": "Audio-visual deepfakes are becoming more popular due to their realism and accessibility. This trend significantly increases the risk of malicious uses. To defend against this, we need a more robust, effective, and fine-grained representation learning method to detect such content. Existing audio-visual deepfake detection methods rely on global representations trained with standard contrastive learning, overlooking fine-grained local cues such as subtle facial attributes and acoustic patterns. Moreover, post-fusion of the audio-visual streams fails to capture the intrinsic features required to learn inter- and intra-modality relationships in audio-visual deepfakes. We propose HashFormer, a unified, lightweight framework for multimodal audio-visual deepfake detection that is robust to missing modality. HashFormer introduces three components. First, Weighted Forgery Alignment (WFA), a contrastive-style loss with weighted labels that captures fine-grained local cues in a binary hash space and regularizes embeddings to prevent global similarity from dominating. Second, a Selective Forgery Alignment (SFA) partitions the transformer into modality-specific branches that focus on unimodal cues while learning cross-modal relationships through modality-specific tokens.",
+        "abstract_ko": "오디오-비주얼 딥페이크는 높은 사실성과 접근성으로 인해 점점 더 널리 확산되고 있으며, 이러한 추세는 악의적 활용의 위험을 크게 증가시킵니다. 이에 대응하기 위해서는 이러한 콘텐츠를 탐지할 수 있는 보다 강건하고 효과적이며 세밀한 표현 학습 방법이 필요합니다. 기존의 오디오-비주얼 딥페이크 탐지 방법은 표준 대조 학습(contrastive learning)으로 학습된 전역 표현에 의존하여, 미세한 얼굴 속성이나 음향 패턴과 같은 세밀한 지역적 단서를 간과합니다. 또한 오디오와 비주얼 스트림을 사후 융합(post-fusion)하는 방식은 오디오-비주얼 딥페이크에서 모달리티 간 및 모달리티 내 관계를 학습하는 데 필요한 본질적 특징을 포착하지 못합니다. 본 연구에서는 결측 모달리티에 강건한 멀티모달 오디오-비주얼 딥페이크 탐지를 위한 통합 경량 프레임워크인 HashFormer를 제안합니다. HashFormer는 세 가지 구성 요소를 도입합니다. 첫째, 가중 레이블을 사용하는 대조 학습 방식의 손실 함수인 Weighted Forgery Alignment(WFA)는 이진 해시 공간에서 세밀한 지역적 단서를 포착하고, 전역 유사도가 지배하지 않도록 임베딩을 정규화합니다. 둘째, Selective Forgery Alignment(SFA)는 트랜스포머를 모달리티별 브랜치로 분할하여 단일 모달 단서에 집중하는 동시에, 모달리티별 토큰을 통해 교차 모달 관계를 학습합니다."
+    },
+    {
+        "title": "RAG 기반 간접 프롬프트 인젝션 공격에서 난독화 기법별 공격 성능 분석",
+        "authors": [
+            "Ye Ju Kim",
+            "Minju Song",
+            "Simon S. Woo"
+        ],
+        "venue_full": "Conference on Information Security and Cryptography-Winter",
+        "venue": "CISC-W",
+        "track": "Main Paper",
+        "presentationType": "Poster Presentation",
+        "Factor": [
+            "",
+            0
+        ],
+        "year": 2026,
+        "links": {
+            "conf": "https://www.cisc.or.kr/"
+        },
+        "img": "/img/Publications/2026_CISC-W-YejuKim_MinjuSong.png",
+        "abstract": "언어 모델 기반 오픈소스 및 상용 기술의 발전과 활용이 확대됨에 따라 다양한 보안 위협과 공격 기법이 등장하고 있다. 특히 간접 프롬프트 인젝션(Indirect Prompt Injection)은 RAG 기반 시스템이 참조하는 문서에 악성 프롬프트를 삽입하여 언어 모델의 응답을 공격자가 의도한 방향으로 유도하는 공격 방식이다. 이러한 악성 프롬프트는 일반 텍스트뿐만 아니라 다양한 인코딩 및 난독화 형태로 은닉될 수 있다. 이에 본 연구에서는 RAG 시스템을 대상으로 순수 텍스트와 다양한 인코딩 및 난독화 기법을 적용한 간접 프롬프트 인젝션 공격을 구성한다. 각 공격 방식에 따른 언어 모델의 공격 성공률(ASR)과 응답 변화를 비교·분석하여, 악성 프롬프트의 표현 및 은닉 방식이 공격 성공률에 미치는 영향을 탐색한다. 이를 통해 다양한 은닉 방식에 따른 간접 프롬프트 인젝션의 특성을 분석하고, 언어 모델 기반 RAG 시스템의 보안 취약점을 분석하는 것을 목적으로 한다.",
+        "abstract_ko": "언어 모델 기반 오픈소스 및 상용 기술의 발전과 활용이 확대됨에 따라 다양한 보안 위협과 공격 기법이 등장하고 있다. 특히 간접 프롬프트 인젝션(Indirect Prompt Injection)은 RAG 기반 시스템이 참조하는 문서에 악성 프롬프트를 삽입하여 언어 모델의 응답을 공격자가 의도한 방향으로 유도하는 공격 방식이다. 이러한 악성 프롬프트는 일반 텍스트뿐만 아니라 다양한 인코딩 및 난독화 형태로 은닉될 수 있다. 이에 본 연구에서는 RAG 시스템을 대상으로 순수 텍스트와 다양한 인코딩 및 난독화 기법을 적용한 간접 프롬프트 인젝션 공격을 구성한다. 각 공격 방식에 따른 언어 모델의 공격 성공률(ASR)과 응답 변화를 비교·분석하여, 악성 프롬프트의 표현 및 은닉 방식이 공격 성공률에 미치는 영향을 탐색한다. 이를 통해 다양한 은닉 방식에 따른 간접 프롬프트 인젝션의 특성을 분석하고, 언어 모델 기반 RAG 시스템의 보안 취약점을 분석하는 것을 목적으로 한다."
+    },
+    {
+        "title": "AI 생성물 탐지를 위한 주파수 파워 스펙트럼 기반 실증적 연구",
+        "authors": [
+            "Minki Chung",
+            "Sangyong Lee",
+            "Sungbin Youn",
+            "Dongseong Son",
+            "Simon S. Woo"
+        ],
+        "venue_full": "Conference on Information Security and Cryptography-Winter",
+        "venue": "CISC-W",
+        "track": "Main Paper",
+        "presentationType": "Poster Presentation",
+        "Factor": [
+            "",
+            0
+        ],
+        "year": 2026,
+        "links": {
+            "conf": "https://www.cisc.or.kr/"
+        },
+        "img": "/img/Publications/2026-CISC-W-Sangyong.png",
+        "abstract": "최근 생성형 AI 기술의 발전으로 정교한 합성 영상이 확산되면서, 이를 식별하기 위한 포렌식 탐지 기술의 중요성이 증대되고 있다. 대표적인 주파수 기반 AIGC(Artificial IntelligenceGenerated Content) 탐지 모델인 WaveRep은 학습 단계에서 웨이블릿 분해를 통해 저주파 대역을 치환함으로써 시맨틱 편향을 배제하고 포렌식 단서에 집중하도록 설계되어 우수한 성능을보고하였다. 그러나 실제 콘텐츠 유통 환경에서 발생하는 압축, 리사이즈, 블러, 평행 이동 등의입력 변형이 가해졌을 때, 영상의 주파수 특성과 WaveRep의 탐지 성능이 구체적으로 어떻게변화하는지에 대한 실증적 분석은 부족하다. 이에 본 연구에서는 다양한 입력 변형에 따른WaveRep의 강건성을 평가하고, 주파수 표현의 변화와 탐지 성능 간의 관계를 분석한다. 실제영상과 8종의 AI 생성 모델에서 생성한 총 100개의 평가 영상에 각 입력 변형을 독립적으로 적용하고, 변형 전후의 평균 주파수 파워 스펙트럼과 탐지 성능을 비교하였다. WaveRep은 원본에서 98%의 정확도를 보였고 평행이동과 JPEG 압축에서는 각각 99%와 97%의 정확도를 기록했다. 그러나 동일한 수준의 고주파 성분 감쇄(~55%)를 보인 25% 리사이즈와 가우시안 블러(σ=3.0)에서는 각각 92%, 75%의 정확도를 보였다. 이러한 결과는 주파수 스펙트럼의 시각적 변화와 탐지 성능 변화가 반드시 동일한 경향을 보이지 않으며, 입력 변형의 종류와 강도에 따라 탐지 강건성이 다르게 나타남을 보여준다.",
+        "abstract_ko": "최근 생성형 AI 기술의 발전으로 정교한 합성 영상이 확산되면서, 이를 식별하기 위한 포렌식 탐지 기술의 중요성이 증대되고 있다. 대표적인 주파수 기반 AIGC(Artificial IntelligenceGenerated Content) 탐지 모델인 WaveRep은 학습 단계에서 웨이블릿 분해를 통해 저주파 대역을 치환함으로써 시맨틱 편향을 배제하고 포렌식 단서에 집중하도록 설계되어 우수한 성능을보고하였다. 그러나 실제 콘텐츠 유통 환경에서 발생하는 압축, 리사이즈, 블러, 평행 이동 등의입력 변형이 가해졌을 때, 영상의 주파수 특성과 WaveRep의 탐지 성능이 구체적으로 어떻게변화하는지에 대한 실증적 분석은 부족하다. 이에 본 연구에서는 다양한 입력 변형에 따른WaveRep의 강건성을 평가하고, 주파수 표현의 변화와 탐지 성능 간의 관계를 분석한다. 실제영상과 8종의 AI 생성 모델에서 생성한 총 100개의 평가 영상에 각 입력 변형을 독립적으로 적용하고, 변형 전후의 평균 주파수 파워 스펙트럼과 탐지 성능을 비교하였다. WaveRep은 원본에서 98%의 정확도를 보였고 평행이동과 JPEG 압축에서는 각각 99%와 97%의 정확도를 기록했다. 그러나 동일한 수준의 고주파 성분 감쇄(~55%)를 보인 25% 리사이즈와 가우시안 블러(σ=3.0)에서는 각각 92%, 75%의 정확도를 보였다. 이러한 결과는 주파수 스펙트럼의 시각적 변화와 탐지 성능 변화가 반드시 동일한 경향을 보이지 않으며, 입력 변형의 종류와 강도에 따라 탐지 강건성이 다르게 나타남을 보여준다."
+    },
+    {
         "title": "BoDA: Boundary-Distance-Aware Coreset Selection for Efficient Machine Unlearning",
         "authors": [
             "Hyunjune Kim",
@@ -25,7 +97,7 @@ const PUBLICATIONS_DATA_LOCAL = [
     {
         "title": "Decomposed Attention Frequency Debiased Transformer Model: Large Time-series Model for Satellite Orbit Prediction",
         "authors": [
-            "Kanjun Lee",
+            "Kangjun Lee",
             "Seungwon Jeong",
             "Jongu Park",
             "Youjin Shin",
@@ -2616,7 +2688,7 @@ const PUBLICATIONS_DATA_LOCAL = [
         "links": {
             "conf": "https://doi.org/10.1109/tdsc.2023.3235951"
         },
-        "img": "TDSC.PNG",
+        "img": "/img/Publications/TDSC.PNG",
         "abstract": "Decentralized Identity (DID) is emerging as a new digital identity management scheme that promises users complete control of their personal data and identification without central authority involvement. The World Wide Web Consortium (W3C) has drafted the DID standard and provided reference implementations. We conduct a security analysis of the W3C DID standard and the reference universal resolver implementation, focusing on user privacy in the DID resolving process. The universal resolver is the key component in the architecture that processes DID requests and DID document retrievals. Our analysis demonstrates that privacy issues can arise due to the imprudent design of the universal resolver. Furthermore, we found that side-channels in the DID document caching schemes of real-world DID services can entail privacy concerns. Motivated by our security analysis, we present a novel  DID resolving design, called Oblivira, to enable obliviously DID resolving. Oblivira is a secure resolving agent with a small footprint that enforces the universal resolver to resolve requests without knowing their content. We also propose a privacy-preserving DID document caching scheme that eliminates side-channels. Our evaluation results show that Oblivira only incurs approximately 2.6\\% of overhead on average with different resolver settings (3, 6, and 12 threads).",
         "abstract_ko": "분산형 신원(DID)은 사용자가 중앙 권한의 개입 없이 자신의 개인 데이터와 신원을 완전히 제어할 수 있도록 약속하는 새로운 디지털 신원 관리 체계로 부상하고 있습니다. 세계 웹 컨소시엄(W3C)은 DID 표준을 초안 작성하고 참조 구현을 제공했습니다. 본 연구에서는 W3C DID 표준과 참조 범용 리졸버 구현에 대한 보안 분석을 수행하며, DID 해결 과정에서 사용자 프라이버시에 초점을 맞췄습니다. 범용 리졸버는 DID 요청 처리와 DID 문서 검색을 수행하는 아키텍처의 핵심 구성 요소입니다. 우리의 분석은 범용 리졸버의 부주의한 설계로 인해 프라이버시 문제가 발생할 수 있음을 보여줍니다. 또한, 실제 DID 서비스의 DID 문서 캐싱 방식에서 발생할 수 있는 부채널이 프라이버시 문제를 초래할 수 있음을 발견했습니다. 보안 분석에 영감을 받아, 본 연구에서는 Oblivira라는 새로운 DID 해결 설계를 제시하여, 무지한 DID 해결을 가능하게 합니다. Oblivira는 작은 크기의 보안 해결 에이전트로, 범용 해석기가 요청을 내용을 알지 못한 채 해결하도록 강제합니다. 또한 부가 채널을 제거하는 개인정보 보호 DID 문서 캐싱 방식을 제안합니다. 평가 결과, Oblivira는 3, 6, 12스레드 등 다양한 해석기 설정에서 평균 약 2.6%의 오버헤드만 발생한다는 것을 보여줍니다."
     },
@@ -2661,7 +2733,7 @@ const PUBLICATIONS_DATA_LOCAL = [
         "links": {
             "conf": "https://doi.org/10.1007/s10618-023-00981-1"
         },
-        "img": "sowon.JPG",
+        "img": "/img/Publications/sowon.JPG",
         "abstract": "In this paper, we present SmartConDetect as a tool for detecting security vulnerabilities in Solidity smart contracts. SmartConDetect is a static analysis tool that extracts code fragments from Solidity smart contracts and uses a pre-trained BERT model to find susceptible code patterns. To demonstrate the performance of SmartConDetect, we use two public datasets, and our dataset (SmartConDataset) collected from the real-world Ethereum blockchain network. Our experimental results show that SmartConDetect significantly outperforms all state-of-the-art methods, achieving 90.9\\% F1-score when using our own dataset. Specifically, SmartConDetect is about 2 times faster than SmartCheck in detection. Furthermore, we conduct a real-world case study to analyze the distribution of detected vulnerabilities.",
         "abstract_ko": "본 논문에서는 Solidity 스마트 계약의 보안 취약점을 탐지하는 도구로서 SmartConDetect를 소개합니다. SmartConDetect는 Solidity 스마트 계약에서 코드 조각을 추출하고, 사전 학습된 BERT 모델을 사용하여 취약한 코드 패턴을 찾는 정적 분석 도구입니다. SmartConDetect의 성능을 입증하기 위해 두 개의 공개 데이터셋과 실제 이더리움 블록체인 네트워크에서 수집한 데이터셋(SmartConDataset)을 사용합니다. 실험 결과는 SmartConDetect가 자체 데이터셋을 사용할 때 90.9%의 F1 점수를 기록하며 모든 최첨단 방법을 훨씬 능가한다는 것을 보여줍니다. 구체적으로, SmartConDetect는 SmartCheck보다 약 2배 빠른 탐지 속도를 보여줍니다. 또한, 본 연구에서는 탐지된 취약점의 분포를 분석하기 위한 실제 사례 연구를 수행했습니다."
     },
@@ -3191,7 +3263,7 @@ const PUBLICATIONS_DATA_LOCAL = [
         ],
         "year": 2022,
         "links": {},
-        "img": "dead.JPG",
+        "img": "/img/Publications/dead.JPG",
         "abstract": "As the number of lonely deaths increases due to the aging population and the increase in single-person households, the frequency of discovery of decomposed corpses in death cases is gradually increasing. In the wake of the strengthening of on-site guidelines by the National Police Agency and the adjustment of the prosecution and police investigation rights, the need for identification and autopsy at the scene is being emphasized. Although the existing forensic face restoration technology using face bones has accumulated a number of previous studies, there is a limitation in that the restoration results may vary due to many factors such as the thickness and nature of facial soft tissue, shape of eyes or nose, and distribution of body hair. Based on the fact that facial recognition technology using facial landmarks is becoming common all over the world, this study aims to help quickly and accurately identify the faces of corrupt bodies that expand due to postmortem-change.\nIn this study, living data such as ID cards and post-mortem data were collected for bodies identified with fingerprints, and compared pairs were formed, and face recognition technology used the MTCNN model, which is currently widely used in the field. The artificial intelligence model, which determines whether live data and post-data match, selected and analyzed Arcface, which is the same among a total of seven open-source models (VGG-Face, FaceNet, OpenFace, DeepFace, DeepID, ArcFace, Dlib).\nThe performance of the artificial intelligence model (Arcface) was evaluated by comparing the results of the judgment of the expert group, the general public group, and the entire human group. As a result of comparison using 107 pairs of original data, the same person judgment rate was found to be 51.4% in the expert group, 22.4% in the general population, and 29.0% in the total human group, and the artificial intelligence model was 47.7%. As a result of reviewing the original data, it was determined that changes in skin color due to decomposition could affect the performance of artificial intelligence models According to this judgment, when the original data were preprocessed in gray scale, the judgment rate of the same person as the artificial intelligence model was 50.5%, which showed an improvement in performance of about 3%. \nThrough this study, it was found that only the currently developed artificial intelligence model showed facial recognition performance close to that of a group of experts. It is expected that face recognition performance can be further improved if various pretreatment technologies reflecting the characteristics of the postmortem change are developed and applied in the future.\n인구 고령화 및 1인 가구의 증가는 고독사의 증가로 이어져 변사사건에서 부패 시신이 발견되는 빈도가 점차 높아지고 있다. 경찰청의 현장 지침 강화 및 검경 수사권 조정 등을 계기로 현장에서는 신원 확인 및 부검의 필요성이 강조되고 있다. 얼굴뼈를 활용한 기존의 법의학적 얼굴 복원 기술은 다수의 선행연구 결과가 축적되어 있지만, 얼굴 연부조직의 두께나 성상, 눈이나 코의 형태, 체모의 분포 등의 고려 요소가 많아 복원 결과가 달라질 수 있다는 한계가 존재한다. 본 연구는 얼굴의 특징점(face landmark)을 활용하는 얼굴 인식 기술이 전세계적으로 보편화되고 있다는 점에 착안하여, 사후변화로 인해 연부조직이 팽창된 부패 시신의 얼굴을 복원하거나 생전의 사진과 비교하여 동일인 여부를 판정함으로써 신속하고 정확한 신원확인에 도움을 주고자 한다. \n 본 연구에서는 지문 등으로 신원이 확인된 시신을 대상으로 신분증 등의 생전 데이터와 검안 또는 부검 당시 촬영된 사후데이터를 수집한 뒤 각각 짝을 지어 비교쌍을 구성하였으며, 얼굴 인식 기술은 현재 해당 분야에서 많이 활용되고 있는 MTCNN 모델을 활용하였다. 생전데이터와 사후데이터의 일치 여부를 판단하는 인공지능모델은 총 7개의 open source 모델(VGG-Face, FaceNet, OpenFace, DeepFace, DeepID, ArcFace, Dlib) 중 가장 동일인 판정률의 빈도가 가장 높게 나타난 Arcface를 선정하여 분석하였다.\n 인공지능모델(Arcface)의 성능은 전문가집단과 일반인 집단, 전체 사람 집단의 판정 결과와 비교하여 평가하였다. 원본 데이터 107쌍을 이용한 비교 결과, 동일인 판정률은 전문가집단 51.4%, 일반인 22.4%, 전체 사람 집단 29.0%로 조사되었으며, 인공지능모델은 47.7%로 나타났다. 원본 데이터를 검토한 결과, 부패로 인한 피부색의 변화가 인공지능모델의 성능에 영향을 줄 가능성이 있다고 판단되었다. 이러한 판단에 따라 원본 데이터를 회색조(gray scale)로 전처리하였을 때 인공지능모델의 동일인 판정률은 50.5%로, 약 3%의 성능이 향상되는 것을 볼 수 있었다. \n본 연구를 통해 현재 개발되어 있는 인공지능모델만으로도 전문가 집단에 근접한 얼굴 인식 성능을 보이는 것을 알 수 있었다. 향후 사후변화의 특성을 반영한 다양한 전처리 기법을 개발하여 적용할 경우 얼굴 인식 성능을 더욱 향상시킬 수 있을 것으로 기대된다.",
         "abstract_ko": "고령화와 1인 가구 증가로 인한 고독사 증가로 인해 사망 사건에서 부패된 시신 발견 빈도가 점차 증가하고 있다. 경찰청의 현장 지침 강화와 검찰·경찰 수사권 조정에 따라 현장에서의 신원 확인과 부검의 필요성이 강조되고 있다. 얼굴 뼈를 이용한 기존의 법의학적 얼굴 복원 기술은 다수의 선행 연구가 축적되어 있지만, 안면 연부 조직의 두께와 성질, 눈이나 코의 형태, 체모 분포 등 여러 요인에 따라 복원 결과가 달라질 수 있다는 한계가 있다. 얼굴 특징점을 이용한 얼굴 인식 기술이 전 세계적으로 보편화되고 있다는 사실을 바탕으로, 본 연구는 사후 변화로 인해 팽창된 시신의 얼굴을 빠르고 정확하게 식별하는 데 도움을 주는 것을 목표로 한다. 본 연구에서는 지문으로 확인된 시신에 대해 신분증과 같은 생체 데이터와 사후 데이터를 수집하고 비교 쌍을 구성하였으며, 얼굴 인식 기술에는 현재 현장에서 널리 사용되는 MTCNN 모델을 사용하였다. 생체 데이터와 사후 데이터가 일치하는지를 판단하는 인공지능 모델로, 총 7개의 오픈 소스 모델(VGG-Face, FaceNet, OpenFace, DeepFace, DeepID, ArcFace, Dlib) 중 동일한 ArcFace를 선택하여 분석하였다. 인공지능 모델(Arcface)의 성능은 전문가 그룹, 일반 대중 그룹, 전체 인간 그룹의 판단 결과를 비교하여 평가하였다. 107쌍의 원본 데이터를 사용한 비교 결과, 동일 인물 판단률은 전문가 그룹에서 51.4%, 일반 대중에서는 22.4%, 전체 인간 그룹에서는 29.0%였으며, 인공지능 모델은 47.7%였다. 원본 데이터를 검토한 결과, 부패로 인한 피부 색 변화가 인공지능 모델의 성능에 영향을 미칠 수 있음이 확인되었다. 이러한 판단에 따라 원본 데이터를 그레이 스케일로 전처리했을 때, 인공지능 모델과 동일 인물 판단률은 50.5%였으며, 약 3% 정도 성능이 향상됨을 보여주었다. Through this study, it was found that only the currently developed artificial intelligence model showed facial recognition performance close to that of a group of experts. It is expected that face recognition performance can be further improved if various pretreatment technologies reflecting the characteristics of the postmortem change are developed and applied in the future. The aging population and the increase in single-person households have led to a rise in lonely deaths, resulting in a gradually higher frequency of decomposed bodies being found in unnatural death cases. With the strengthened on-site guidelines of the National Police Agency and adjustments to investigative authority between the police and prosecutors, the need for identification and postmortem examination has been emphasized on-site. Although existing forensic facial reconstruction techniques using facial bones have accumulated results from numerous prior studies, there are limitations as the reconstruction results can vary due to many factors such as the thickness and characteristics of facial soft tissues, shapes of the eyes or nose, and the distribution of body hair. This study, noting that facial recognition technology utilizing facial landmarks has become widespread worldwide, aims to assist in rapid and accurate identification by restoring the faces of decomposed bodies with postmortem soft tissue swelling or comparing them with pre-mortem photographs to determine identity. In this study, data from deceased individuals whose identities were confirmed through fingerprints and other means were collected, including pre-mortem data such as identification cards and post-mortem data photographed during autopsy or examination. Pairs were then created for comparison. The face recognition technology used the MTCNN model, which is widely utilized in this field. Among seven open-source AI models (VGG-Face, FaceNet, OpenFace, DeepFace, DeepID, ArcFace, Dlib), ArcFace, which showed the highest frequency of correct identifications, was selected to evaluate whether the pre-mortem and post-mortem data matched. The performance of the AI model (ArcFace) was assessed by comparing it with the judgments made by expert groups, general public groups, and overall human groups. Using 107 pairs of original data, the correct identification rates were 51.4% for the expert group, 22.4% for the general public group, 29.0% for the overall human group, and 47.7% for the AI model. Upon reviewing the original data, it was judged that changes in skin color due to decomposition could influence the AI model's performance. Accordingly, when the original data were preprocessed into grayscale, the AI model's correct identification rate improved to 50.5%, showing an approximately 3% performance increase. This study demonstrated that currently developed AI models can achieve face recognition performance close to that of expert groups. In the future, it is expected that developing and applying various preprocessing techniques that reflect the characteristics of post-mortem changes could further improve face recognition performance."
     },
@@ -3843,7 +3915,7 @@ const PUBLICATIONS_DATA_LOCAL = [
         "links": {
             "conf": "https://doi.org/10.1109/access.2021.3083897"
         },
-        "img": "gdpr.PNG",
+        "img": "/img/Publications/gdpr.PNG",
         "abstract": "In this study, we analyze GDPR provisions and recitals as well as relevant EU guidelines to propose quantifiable consent conditions to check whether website providers are compliant with the GDPR. We then evaluate the extent to which various popular web service providers meet these conditions.",
         "abstract_ko": "본 연구에서는 GDPR 조항과 전제조항뿐만 아니라 관련 EU 지침을 분석하여 웹사이트 제공자가 GDPR을 준수하는지 확인할 수 있는 정량화 가능한 동의 조건을 제안합니다. 그 후, 다양한 인기 있는 웹 서비스 제공자가 이러한 조건을 얼마나 충족하는지 평가합니다."
     },

@@ -25,7 +25,7 @@
                 <p class="leading-relaxed text-gray-700 mb-4" data-i18n-html="datasets.coco.body">We utilized the <a href="https://cocodataset.org/#home" target="_blank" class="text-blue-600 hover:text-blue-800">COCO dataset</a> to generate a manipulated dataset. Given that the dataset comes with provided labels (masks), we initially identified the desired portions in the original images by applying the mask to them. Subsequently, we used these specific regions to manipulate other images. Each image was altered with approximately 8 to 10 objects, resulting in a total of around 900k manipulated images.</p>
 
                 <p class="text-center mt-5">
-                    <img loading="lazy" src="" onerror="this.src=getImg('/img/Publications/Screen Shot 2023-12-11 at 2.15.08 PM.png')" alt="COCO Spliced Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
+                    <img loading="lazy" src="" onerror="webImgSwap(this, '/img/Publications/Screen Shot 2023-12-11 at 2.15.08 PM.png')" alt="COCO Spliced Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
                 </p>
             </div>
         </div>
@@ -37,7 +37,7 @@
                 <p class="leading-relaxed text-gray-700 mb-4" data-i18n-html="datasets.sat.body">We used <a href="http://deepglobe.org/" target="_blank" class="text-blue-600 hover:text-blue-800">DeepGlop dataset</a> to create Satellite Forgery images by following the method proposed in <a href="https://openaccess.thecvf.com/content_CVPRW_2020/papers/w39/Horvath_Manipulation_Detection_in_Satellite_Images_Using_Deep_Belief_Networks_CVPRW_2020_paper.pdf" target="_blank" class="text-blue-600 hover:text-blue-800">Deep Belief networks</a>. A total of 293 orthorectified images with an image resolution of $1000 \times 1000$ pixels were collected. We use 100 of the 293 orthorectified images to create manipulated images. 19 different objects are spliced into the 100 images generating a total of 500 manipulated images with their corresponding manipulation ground truth masks. The 19 objects include rockets, planes, and drone images. The figure shown below illustrates some examples from the manipulated dataset.</p>
 
                 <p class="text-center mt-5">
-                    <img loading="lazy" src="" onerror="this.src=getImg('/img/Publications/satellite_forgery.png')" alt="Satellite Forgery Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
+                    <img loading="lazy" src="" onerror="webImgSwap(this, '/img/Publications/satellite_forgery.png')" alt="Satellite Forgery Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
                 </p>
             </div>
         </div>
@@ -53,7 +53,7 @@
                 </div>
 
                 <p class="text-center mt-5">
-                    <img loading="lazy" src="" onerror="this.src=getImg('/img/Publications/rwdf23_cikm23.png')" alt="RWDF-23 Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
+                    <img loading="lazy" src="" onerror="webImgSwap(this, '/img/Publications/rwdf23_cikm23.png')" alt="RWDF-23 Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
                 </p>
             </div>
         </div>
@@ -65,7 +65,7 @@
                 <p class="leading-relaxed text-gray-700 mb-4" data-i18n-html="datasets.fakeav.body">In FakeAVCeleb, we propose a novel Audio-Video Deepfake dataset that contains synthesized lip-synced fake audios. To generate a more realistic dataset, we selected real YouTube videos of celebrities having four racial backgrounds (Caucasian, Black, East Asian, and South Asian) to counter the racial bias issue.</p>
 
                 <p class="text-center mt-5">
-                    <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/FakeAVCeleb/fakeceleb_nips2021.png')" alt="FakeAVCeleb Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
+                    <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/FakeAVCeleb/fakeceleb_nips2021.png')" alt="FakeAVCeleb Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
                 </p>
             </div>
         </div>
@@ -81,7 +81,7 @@
                 </div>
 
                 <p class="text-center mt-5">
-                    <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/VFP.JPG')" alt="VFP290K Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
+                    <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/VFP.JPG')" alt="VFP290K Example" class="max-w-full h-auto rounded-lg shadow-lg mx-auto" />
                 </p>
             </div>
         </div>
@@ -127,22 +127,22 @@
                 </h5>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-12">
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 1" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 1" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection3.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 2" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection3.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 2" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection4.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 3" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection4.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 3" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection1.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 4" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection1.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 4" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection2.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 5" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection2.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 5" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-video bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_detection5.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 6" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_detection5.jpg')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="AGC Detection Example 6" />
                     </div>
                 </div>
 
@@ -152,22 +152,22 @@
                 </h5>
                 <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 1" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 1" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification1.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 2" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification1.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 2" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification2.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 3" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification2.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 3" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification3.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 4" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification3.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 4" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification4.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 5" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification4.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 5" />
                     </div>
                     <div class="overflow-hidden rounded-lg shadow-sm border border-gray-200 aspect-square bg-gray-100">
-                        <img loading="lazy" src="" onerror="this.src=getImg('img/datasets/VFP290k/AGC_classification5.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 6" />
+                        <img loading="lazy" src="" onerror="webImgSwap(this, 'img/datasets/VFP290k/AGC_classification5.jpg')" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500" alt="AGC Classification Example 6" />
                     </div>
                 </div>
             </div>

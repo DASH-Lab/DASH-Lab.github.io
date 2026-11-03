@@ -72,13 +72,14 @@ function renderPublication(p) {
             </td>
         </tr>` : '';
 
-    // Using global getImg() from common.js
+    // Using global getImg() from common.js (original, used for the enlarge lightbox);
+    // the thumbnail shows the optimized webImg() copy and falls back to the original
     const imgUrl = p.img ? getImg(p.img) : '';
     
     const imgHtml = p.img ? `
         <div class="publication-img-container">
             <div class="publication-img-wrapper" onclick="openModal('${imgUrl}', '${p.title.replace(/'/g, "\\'")}')">
-                <img loading="lazy" src="${imgUrl}" alt="${p.title}" class="publication-img" onerror="this.style.display='none';this.parentElement.style.display='none'">
+                <img loading="lazy" decoding="async" data-src="${webImg(p.img)}" alt="${p.title}" class="publication-img" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${imgUrl}'}else{this.onerror=null;this.style.display='none';this.parentElement.style.display='none'}">
             </div>
         </div>` : '';
 
@@ -151,8 +152,8 @@ function filterPublications(query) {
         if (searchResults) searchResults.remove();
 
         // Show current year
-        if (currentYear) showYear(currentYear);
-        else if (years.length > 0) showYear(years[0]);
+        if (currentYear) showYear(currentYear, false);
+        else if (years.length > 0) showYear(years[0], false);
         return;
     }
 
@@ -191,6 +192,19 @@ function filterPublications(query) {
     }
     
     container.appendChild(searchSection);
+    activatePubImages(searchSection);
+}
+
+/**
+ * Thumbnails are rendered with data-src so hidden year sections don't download
+ * anything; images get their real src only when their section is shown.
+ */
+function activatePubImages(root) {
+    if (!root) return;
+    root.querySelectorAll('img[data-src]').forEach(img => {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+    });
 }
 
 // Abstract toggle
@@ -286,12 +300,12 @@ function initializePublications() {
         const initial = hashYear && years.includes(hashYear) ? hashYear : (years.length ? years[0] : null);
 
         if (initial) {
-            showYear(initial);
+            showYear(initial, false);
         } else {
             if(years.length === 0) {
                     loadingDiv.innerHTML = '<p class="text-center text-gray-500 py-10">No publications found.</p>';
             } else {
-                    showYear(years[0]);
+                    showYear(years[0], false);
             }
             updateNavigationButtons(); 
         }
@@ -316,7 +330,7 @@ function initializePublications() {
     }
 }
 
-function showYear(year) {
+function showYear(year, scrollToContent = true) {
     // Remove search results if they exist
     const searchResults = document.getElementById('search-results-section');
     if (searchResults) {
@@ -339,6 +353,7 @@ function showYear(year) {
     if (selected) {
         selected.classList.add('active');
         selected.style.display = 'block';
+        activatePubImages(selected);
     }
 
     document.querySelectorAll('.year-btn').forEach(btn => btn.classList.remove('active'));
@@ -349,7 +364,8 @@ function showYear(year) {
     updateNavigationButtons();
     
     const contentArea = document.getElementById('publications-content');
-    if(contentArea.offsetTop > 0) {
+    // Only scroll when the user picks a year — not on first load, search reset or language switch
+    if (scrollToContent && contentArea.offsetTop > 0) {
             const contentTop = contentArea.offsetTop - 180; // Adjusted for sticky header
             window.scrollTo({ top: contentTop, behavior: 'smooth' });
     }
@@ -439,7 +455,7 @@ window.addEventListener('dash:langchange', () => {
     });
     generateYearButtons();
     if (query) filterPublications(query);
-    else if (savedYear) showYear(savedYear);
+    else if (savedYear) showYear(savedYear, false);
     if (searchInput && typeof DashI18n !== 'undefined') {
         searchInput.placeholder = DashI18n.t('common.searchPubs');
     }

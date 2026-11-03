@@ -47,6 +47,7 @@
         'footer.ai': { en: 'Dept of AI', ko: '인공지능학과' },
         'footer.madeBy': { en: 'Made by', ko: '제작' },
         'footer.copyright': { en: 'Copyright ©', ko: 'Copyright ©' },
+        'footer.backToTop': { en: 'Back to top', ko: '맨 위로' },
 
         // --- Common UI ---
         'common.close': { en: 'Close', ko: '닫기' },
@@ -129,6 +130,7 @@
         'news.title': { en: 'DASH LAB - News', ko: 'DASH LAB - 소식' },
         'news.heading': { en: 'News & Events', ko: '소식 및 행사' },
         'news.archive': { en: 'News Archive', ko: '소식 아카이브' },
+        'news.latest': { en: 'Latest News', ko: '최신 소식' },
 
         // --- Members ---
         'members.title': { en: 'DASH LAB - Members', ko: 'DASH LAB - 구성원' },

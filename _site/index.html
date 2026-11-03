@@ -48,8 +48,8 @@
                     <!-- Decorative Background Rings -->
                     <div class="absolute inset-0 bg-blue-100 rounded-full scale-150 blur-2xl opacity-40 animate-pulse"></div>
                     <div class="relative w-40 h-40 bg-white rounded-full p-4 shadow-2xl flex items-center justify-center border-4 border-blue-50">
-                        <img src="img/dash_logo/Dashlab_logo.jpg" 
-                             onerror="this.src='https://via.placeholder.com/150?text=DASH+LAB'; this.onerror=null;" 
+                        <img src="img_web/dash_logo/Dashlab_logo.jpg.webp" 
+                             onerror="this.onerror=null;this.src='img/dash_logo/Dashlab_logo.jpg'" 
                              class="w-full h-full object-contain" alt="Logo">
                     </div>
                 </div>
@@ -137,7 +137,7 @@
         </div>
         
         <!-- CAROUSEL -->
-        <div id="home-carousel" class="carousel">
+        <div id="home-carousel" class="carousel photo-gallery">
             <!-- Images injected by news.js -->
         </div>
 
@@ -155,8 +155,8 @@
                     <div class="relative group w-full">
                         <div class="absolute inset-0 bg-blue-200 rounded-2xl blur-xl opacity-0 group-hover:opacity-40 transition-opacity duration-500"></div>
                         <img loading="lazy"
-                             src="img/dash_logo/DASH_LAB_LOGO.png"
-                             onerror="this.src=getImg('img/dash_logo/DASH_LAB_LOGO.png')"
+                             src="img_web/dash_logo/DASH_LAB_LOGO.png.webp"
+                             onerror="this.onerror=null;this.src='img/dash_logo/DASH_LAB_LOGO.png'"
                              alt="DASH LAB Logo"
                              class="relative w-full h-auto object-contain drop-shadow-2xl transition-transform duration-500 group-hover:scale-105"
                         />
@@ -238,7 +238,7 @@
                         aria-haspopup="dialog"
                         aria-controls="poster-ad-modal">
                     <span class="poster-ad-badge" data-i18n="common.joinUs">Join Us</span>
-                    <img src="img/posters/Lab_Infographics.png"
+                    <img src="img_web/posters/Lab_Infographics.png.webp" onerror="this.onerror=null;this.src='img/posters/Lab_Infographics.png'"
                          alt="DASH Lab recruiting infographic seeking PhD students"
                          class="poster-ad-thumb"
                          width="148"
@@ -287,7 +287,7 @@
                         aria-haspopup="dialog"
                         aria-controls="poster-ad-modal">
                     <span class="poster-ad-badge" data-i18n="common.featured">Featured</span>
-                    <img src="img/posters/poster_securemachineslab.png"
+                    <img src="img_web/posters/poster_securemachineslab.png.webp" onerror="this.onerror=null;this.src='img/posters/poster_securemachineslab.png'"
                          alt="Secure Machines Lab poster AI Forensics & Media Integrity"
                          class="poster-ad-thumb"
                          width="148"
@@ -303,7 +303,7 @@
                         aria-haspopup="dialog"
                         aria-controls="poster-ad-modal">
                     <span class="poster-ad-badge">DASH Lab</span>
-                    <img src="img/posters/poster_dash.png"
+                    <img src="img_web/posters/poster_dash.png.webp" onerror="this.onerror=null;this.src='img/posters/poster_dash.png'"
                          alt="DASH Lab research overview poster"
                          class="poster-ad-thumb"
                          width="148"
@@ -319,7 +319,7 @@
                         aria-haspopup="dialog"
                         aria-controls="poster-ad-modal">
                     <span class="poster-ad-badge">2024</span>
-                    <img src="img/posters/Poster_SKKU-DASH_LAB_2024.png"
+                    <img src="img_web/posters/Poster_SKKU-DASH_LAB_2024.png.webp" onerror="this.onerror=null;this.src='img/posters/Poster_SKKU-DASH_LAB_2024.png'"
                          alt="SKKU–DASH Lab 2024 research poster"
                          class="poster-ad-thumb"
                          width="148"
@@ -335,7 +335,7 @@
                         aria-haspopup="dialog"
                         aria-controls="poster-ad-modal">
                     <span class="poster-ad-badge">2024</span>
-                    <img src="img/posters/poster_skku24.png"
+                    <img src="img_web/posters/poster_skku24.png.webp" onerror="this.onerror=null;this.src='img/posters/poster_skku24.png'"
                          alt="DASH Lab 2024 projects poster"
                          class="poster-ad-thumb"
                          width="148"
@@ -395,7 +395,7 @@
             const heroSection = document.getElementById('hero-section');
             if(heroSection) {
                 // Using getImg helper
-                heroSection.style.backgroundImage = `url(${getImg('/img/main_skku5.jpg')})`;
+                heroSection.style.backgroundImage = `url(${webImg('/img/main_skku5.jpg')})`;
             }
             
             // Join / recruit modal: once per browser (localStorage dash_visited).

@@ -5,6 +5,8 @@
 
 let currentNewsPage = 1; // 1-based index
 let newsInterval; // Variable to store the auto-play timer
+const HOME_NEWS_COUNT = 5;       // How many recent items cycle in the banner
+const HOME_NEWS_INTERVAL = 4500; // ms per slide
 
 function renderHomeNews() {
     // Check if newsData is loaded
@@ -13,70 +15,107 @@ function renderHomeNews() {
         return;
     }
 
-    // Get the first 5 items from newsData
-    const recentNews = newsData.slice(0, 5);
-    const item = recentNews[currentNewsPage - 1]; 
-    
+    const recentNews = newsData.slice(0, HOME_NEWS_COUNT);
+    const item = recentNews[currentNewsPage - 1];
+
     const newsTextElement = document.getElementById('news-text');
-    
+
     // Hide original external buttons to fix spacing issue
     const oldPrev = document.getElementById('news-prev');
     const oldNext = document.getElementById('news-next');
     if (oldPrev) oldPrev.style.display = 'none';
     if (oldNext) oldNext.style.display = 'none';
-    
+
     if (newsTextElement && item) {
         const dateLabel = (typeof localizeNewsDate === 'function') ? localizeNewsDate(item) : item.date;
         const textLabel = (typeof localizeNewsText === 'function') ? localizeNewsText(item) : item.text;
+        const latestLabel = (typeof DashI18n !== 'undefined') ? DashI18n.t('news.latest') : 'Latest News';
+        const dots = recentNews.map((_, i) => `
+            <button type="button" class="hn-dot${i === currentNewsPage - 1 ? ' active' : ''}"
+                    onclick="goToNewsPage(${i + 1})" aria-label="News ${i + 1}"></button>`).join('');
+
         newsTextElement.innerHTML = `
-            <div class="flex items-center justify-center gap-3 md:gap-4 max-w-full px-2">
-                <!-- Content Wrapper with Highlight & Click -->
-                <div onclick="openNewsModal(${currentNewsPage - 1})" 
-                     class="flex items-center text-sm md:text-base space-x-2 truncate min-w-0 
-                            bg-white/10 border border-white/20 rounded-full py-1 px-4 
-                            cursor-pointer hover:bg-white/20 transition-colors duration-200">
-                    <span class="text-xl md:text-2xl flex-shrink-0">${item.icon}</span> 
-                    <span class="font-bold text-blue-300 whitespace-nowrap flex-shrink-0">${dateLabel}:</span>
-                    <span class="truncate block min-w-0 text-left">${textLabel}</span>
+            <div class="hn-wrap">
+                <a href="News.html" class="hn-label" title="${latestLabel}">
+                    <span class="hn-pulse"></span><span class="hn-label-text">${latestLabel}</span>
+                </a>
+                <div class="hn-item" role="button" tabindex="0"
+                     onclick="openNewsModal(${currentNewsPage - 1})"
+                     onkeydown="if(event.key==='Enter'){openNewsModal(${currentNewsPage - 1})}">
+                    <span class="hn-icon">${item.icon}</span>
+                    <span class="hn-date">${dateLabel}</span>
+                    <span class="hn-text">${textLabel}</span>
+                </div>
+                <div class="hn-controls">
+                    <button type="button" class="hn-arrow" onclick="changeNewsPage(-1)" aria-label="Previous news">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="hn-dots">${dots}</div>
+                    <button type="button" class="hn-arrow" onclick="changeNewsPage(1)" aria-label="Next news">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
                 </div>
             </div>
+            <div class="hn-progress"><span id="hn-progress-bar"></span></div>
         `;
     }
+}
+
+// Restart (or pause) the thin progress bar that shows time until the next slide
+function setNewsProgress(running) {
+    const bar = document.getElementById('hn-progress-bar');
+    if (!bar) return;
+    bar.style.animation = 'none';
+    void bar.offsetWidth; // force reflow so the animation restarts
+    bar.style.animation = running ? `hnProgress ${HOME_NEWS_INTERVAL}ms linear forwards` : 'none';
 }
 
 // Start automatic cycling
 function startAutoPlay() {
     if (newsInterval) clearInterval(newsInterval); // Prevent duplicates
+    setNewsProgress(true);
     newsInterval = setInterval(() => {
         changeNewsPage(1, true); // true indicates auto-change
-    }, 2000); // 1 seconds per slide
+    }, HOME_NEWS_INTERVAL);
 }
 
 // Stop automatic cycling
 function stopAutoPlay() {
     if (newsInterval) clearInterval(newsInterval);
+    newsInterval = null;
+    setNewsProgress(false);
+}
+
+function goToNewsPage(page) {
+    currentNewsPage = page;
+    renderHomeNews();
+    if (newsInterval) startAutoPlay(); else setNewsProgress(false);
 }
 
 function changeNewsPage(dir, isAuto = false) { 
     if (typeof newsData === 'undefined') return;
 
-    // Limit to first 5 items
-    const maxPages = Math.min(newsData.length, 5);
-    
-    currentNewsPage += dir; 
-    
+    const maxPages = Math.min(newsData.length, HOME_NEWS_COUNT);
+
+    currentNewsPage += dir;
+
     // Loop Logic
     if (currentNewsPage < 1) {
         currentNewsPage = maxPages; // Loop to end
     } else if (currentNewsPage > maxPages) {
         currentNewsPage = 1; // Loop to start
     }
-    
-    renderHomeNews(); 
-    
-    // If the user manually clicked a button (logic kept for robustness, though buttons removed), restart timer
-    if (!isAuto) {
+
+    renderHomeNews();
+
+    if (isAuto) {
+        setNewsProgress(true);
+    } else if (newsInterval) {
+        // Manual click while auto-playing: restart the timer for a full slide
         startAutoPlay();
+    } else {
+        // Paused (e.g. mouse is over the banner): stay paused
+        setNewsProgress(false);
     }
 }
 
@@ -101,6 +140,37 @@ function renderCarousel(limit, selector) {
     // If limit is -1, show all. Otherwise slice.
     const imagesToShow = limit === -1 ? galleryData : galleryData.slice(0, limit);
     const enlargeTitle = (typeof DashI18n !== 'undefined') ? DashI18n.t('common.clickEnlarge') : 'Click to enlarge';
+
+    // Home & News pages: one photo at a time with the classic caption card
+    if (carouselContainer.classList.contains('photo-gallery')) {
+        carouselContainer.innerHTML = imagesToShow.map((item, i) => {
+            const desc = (typeof localizeGalleryDesc === 'function') ? localizeGalleryDesc(item) : item.desc;
+            return `
+            <div class="gallery-cell hg-cell">
+                <div class="hg-frame" title="${enlargeTitle}">
+                    <img decoding="async" ${i < 2 ? 'src' : 'data-flickity-lazyload'}="${webImg(item.src)}" onerror="${webImgFallback(item.src)}" alt="" />
+                </div>
+                <p>${desc}</p>
+            </div>`;
+        }).join('');
+
+        if (typeof Flickity !== 'undefined') {
+            const flkty = new Flickity(carouselContainer, {
+                autoPlay: 4000,
+                pauseAutoPlayOnHover: true,
+                wrapAround: true,
+                lazyLoad: 1, // only the current photo and its neighbours are downloaded
+                pageDots: false,
+                prevNextButtons: true
+            });
+            // Click (not drag) on a photo to enlarge it
+            flkty.on('staticClick', (event, pointer, cellElement, cellIndex) => {
+                if (cellElement) openImageModal(getImg(imagesToShow[cellIndex].src));
+            });
+            carouselContainer.flickityInstance = flkty;
+        }
+        return;
+    }
 
     // Generate HTML — first 2 slides eager for Flickity layout; rest lazy
     const slidesHTML = imagesToShow.map((item, i) => {
@@ -284,7 +354,8 @@ function closeImageModal() {
 
 window.filterNews = filterNews;
 // window.changePage = changePage; // Removed pagination logic
-window.changeNewsPage = changeNewsPage; 
+window.changeNewsPage = changeNewsPage;
+window.goToNewsPage = goToNewsPage;
 window.openNewsModal = openNewsModal;
 window.closeNewsModal = closeNewsModal;
 window.openImageModal = openImageModal;
@@ -329,6 +400,7 @@ document.addEventListener('DOMContentLoaded', () => {
 window.addEventListener('dash:langchange', () => {
     if (document.getElementById('hero-news-banner')) {
         renderHomeNews();
+        if (newsInterval) startAutoPlay();
     }
     if (document.getElementById('home-carousel')) {
         renderCarousel(10, '#home-carousel');

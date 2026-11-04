@@ -75,10 +75,20 @@ function renderPublication(p) {
     // Using global getImg() from common.js (original, used for the enlarge lightbox);
     // the thumbnail shows the optimized webImg() copy and falls back to the original
     const imgUrl = p.img ? getImg(p.img) : '';
-    
+
+    // Optional award, e.g. "award": "Best Paper Award" (optional "award_ko" for Korean)
+    const awardText = p.award
+        ? ((typeof DashI18n !== 'undefined') ? DashI18n.field(p, 'award') : p.award)
+        : '';
+    const awardBadgeHtml = awardText ?
+        `<tr><td class="pb-2"><span class="pub-award-badge"><i class="fas fa-trophy"></i>${awardText}</span></td></tr>` : '';
+    const awardRibbonHtml = awardText ?
+        `<span class="pub-award-ribbon" title="${awardText}"><i class="fas fa-award"></i></span>` : '';
+
     const imgHtml = p.img ? `
         <div class="publication-img-container">
             <div class="publication-img-wrapper" onclick="openModal('${imgUrl}', '${p.title.replace(/'/g, "\\'")}')">
+                ${awardRibbonHtml}
                 <img loading="lazy" decoding="async" data-src="${webImg(p.img)}" alt="${p.title}" class="publication-img" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${imgUrl}'}else{this.onerror=null;this.style.display='none';this.parentElement.style.display='none'}">
             </div>
         </div>` : '';
@@ -88,10 +98,11 @@ function renderPublication(p) {
     const venueText = `${p.venue_full || ''} ${p.venue ? `(${p.venue})` : ''}${p.location ? `, ${p.location}` : ''}, ${p.year}`;
 
     return `
-        <div class="publication-item">
+        <div class="publication-item${awardText ? ' publication-item--award' : ''}">
             <div class="publication-details">
                 <table>
                     <thead>
+                        ${awardBadgeHtml}
                         <tr><th class="text-lg text-gray-900 pb-2"><b>${p.title}</b></th></tr>
                     </thead>
                     <tbody>
@@ -297,7 +308,7 @@ function initializePublications() {
         });
 
         const hashYear = (location.hash || '').replace('#', '');
-        const initial = hashYear && years.includes(hashYear) ? hashYear : (years.length ? years[0] : null);
+        const initial = hashYear && years.map(String).includes(hashYear) ? hashYear : (years.length ? years[0] : null);
 
         if (initial) {
             showYear(initial, false);
@@ -417,7 +428,7 @@ window.closeModal = function() {
 // Event listeners
 window.addEventListener('hashchange', () => {
     const y = (location.hash || '').replace('#', '');
-    if (years.length > 0 && y && years.includes(y)) showYear(y);
+    if (years.length > 0 && y && years.map(String).includes(y)) showYear(y);
 });
 
 document.addEventListener('keydown', (e) => {

@@ -453,6 +453,8 @@
         'prof.award4arch': { en: 'ACM Best Paper Awards Archive', ko: 'ACM Best Paper Awards 아카이브' },
         'prof.award5': { en: 'Invited for Schloss Dagstuhl (Leibniz Center for Informatics) on 23021 Media Forensics and the Challenge of Big Data', ko: 'Schloss Dagstuhl(라이프니츠 정보학 센터) 세미나 23021 Media Forensics and the Challenge of Big Data에 초청되었습니다' },
         'prof.award6': { en: 'KSC 2022 Best Paper Award', ko: 'KSC 2022 Best Paper Award' },
+        'prof.award10': { en: '<a href="https://www.cisc.or.kr/" target="_blank" class="hover:text-amber-700 hover:underline">CISC-W 2026 Best Paper Award</a> (Conference on Information Security and Cryptography-Winter)', ko: '<a href="https://www.cisc.or.kr/" target="_blank" class="hover:text-amber-700 hover:underline">CISC-W 2026 Best Paper Award</a> (한국정보보호학회 동계학술대회)' },
+        'prof.award11': { en: '<a href="https://www.cisc.or.kr/" target="_blank" class="hover:text-amber-700 hover:underline">CISC-W 2024 Best Paper Award</a> (Conference on Information Security and Cryptography-Winter)', ko: '<a href="https://www.cisc.or.kr/" target="_blank" class="hover:text-amber-700 hover:underline">CISC-W 2024 Best Paper Award</a> (한국정보보호학회 동계학술대회)' },
         'prof.award7suffix': { en: ', 27th ACM SIGKDD (KDD)', ko: ', 제27회 ACM SIGKDD (KDD)' },
         'prof.award8': { en: 'The 17th World Conference on Information Security Applications (WISA), Best Paper Award, Korea', ko: '제17회 WISA Best Paper Award (대한민국)' },
         'prof.award9': { en: 'Mary Gates Scholar, University of Washington, Seattle, USA', ko: 'Mary Gates Scholar, University of Washington (시애틀, 미국)' },
@@ -465,7 +467,8 @@
         'prof.venues1': { en: '1 venue', ko: '1개 학술대회' },
 
         'prof.services': { en: 'Professional Services', ko: '학술 봉사 활동' },
-        'prof.leadership': { en: 'Leadership Roles (2024–2025)', ko: '리더십 역할 (2024–2025)' },
+        'prof.leadership': { en: 'Leadership Roles (2024–2026)', ko: '리더십 역할 (2024–2026)' },
+        'prof.lead5': { en: 'AAAI 2026 Senior Program Committee (SPC)', ko: 'AAAI 2026 Senior Program Committee (SPC, 선임 프로그램 위원)' },
         'prof.lead1': { en: 'KDD Research Track Area Chair', ko: 'KDD Research Track Area Chair (영역 위원장)' },
         'prof.lead2': { en: 'CIKM Senior PC on Resource/Demo Track', ko: 'CIKM Resource/Demo Track Senior PC' },
         'prof.lead3': { en: 'IJCAI Web Chair', ko: 'IJCAI Web Chair (웹 위원장)' },

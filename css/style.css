@@ -1050,8 +1050,7 @@ html[lang="ko"] .footer-heading {
     /* Light Blue Gradient */
     padding: 12px 20px;
     border-radius: 8px;
-    border-left: 5px solid #0288d1;
-    /* Strong blue accent on left */
+    border-left: 1px solid #e0e0e0;
     border-right: 1px solid #e0e0e0;
     border-top: 1px solid #e0e0e0;
     border-bottom: 1px solid #e0e0e0;
@@ -1068,8 +1067,6 @@ html[lang="ko"] .footer-heading {
 .gallery-cell:hover p {
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(25, 118, 210, 0.15);
-    border-left-color: #4fc3f7;
-    /* Lighter blue on hover */
 }
 
 @media (max-width: 768px) {
@@ -3797,6 +3794,66 @@ input:checked+.slider:before {
 
     .dash-lang-greeting-card {
         transform: none;
+    }
+}
+
+/* ==========================================================================
+   PUBLICATION AWARDS ("award" field in publications_data.js)
+   ========================================================================== */
+.publication-item--award {
+    position: relative;
+    margin: 12px 0;
+    padding: 24px 20px;
+    border: 1px solid #cfe0f5;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #eef5fd 0%, #f6faff 45%, #ffffff 100%);
+    box-shadow: 0 6px 18px rgba(1, 87, 155, 0.10);
+}
+
+/* Navy pill (lab colours) with a gold trophy */
+.pub-award-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 12px 4px 10px;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #01579b 0%, #004274 100%);
+    color: #ffffff;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px rgba(1, 66, 116, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.pub-award-badge i {
+    color: #fbbf24;
+    font-size: 0.85rem;
+}
+
+/* Small navy medal on the thumbnail corner */
+.pub-award-ribbon {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #01579b, #004274);
+    color: #fbbf24;
+    font-size: 1rem;
+    border: 2px solid #ffffff;
+    box-shadow: 0 3px 10px rgba(1, 66, 116, 0.40);
+    pointer-events: none;
+}
+
+@media (max-width: 767px) {
+    .publication-item--award {
+        padding: 18px 14px;
     }
 }
 

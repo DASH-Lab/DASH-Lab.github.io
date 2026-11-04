@@ -24,6 +24,28 @@ const PUBLICATIONS_DATA_LOCAL = [
         "abstract_ko": "오디오-비주얼 딥페이크는 높은 사실성과 접근성으로 인해 점점 더 널리 확산되고 있으며, 이러한 추세는 악의적 활용의 위험을 크게 증가시킵니다. 이에 대응하기 위해서는 이러한 콘텐츠를 탐지할 수 있는 보다 강건하고 효과적이며 세밀한 표현 학습 방법이 필요합니다. 기존의 오디오-비주얼 딥페이크 탐지 방법은 표준 대조 학습(contrastive learning)으로 학습된 전역 표현에 의존하여, 미세한 얼굴 속성이나 음향 패턴과 같은 세밀한 지역적 단서를 간과합니다. 또한 오디오와 비주얼 스트림을 사후 융합(post-fusion)하는 방식은 오디오-비주얼 딥페이크에서 모달리티 간 및 모달리티 내 관계를 학습하는 데 필요한 본질적 특징을 포착하지 못합니다. 본 연구에서는 결측 모달리티에 강건한 멀티모달 오디오-비주얼 딥페이크 탐지를 위한 통합 경량 프레임워크인 HashFormer를 제안합니다. HashFormer는 세 가지 구성 요소를 도입합니다. 첫째, 가중 레이블을 사용하는 대조 학습 방식의 손실 함수인 Weighted Forgery Alignment(WFA)는 이진 해시 공간에서 세밀한 지역적 단서를 포착하고, 전역 유사도가 지배하지 않도록 임베딩을 정규화합니다. 둘째, Selective Forgery Alignment(SFA)는 트랜스포머를 모달리티별 브랜치로 분할하여 단일 모달 단서에 집중하는 동시에, 모달리티별 토큰을 통해 교차 모달 관계를 학습합니다."
     },
     {
+        "title": "Seams to Traces: Factorizing Complementary Forgery Signals for Generalizable Deepfake Detection",
+        "authors": [
+            "Seungjune Kang",
+            "Simon S. Woo"
+        ],
+        "venue_full": "The 20th ACM International Conference on Web Search and Data Mining",
+        "venue": "WSDM",
+        "track": "Main Paper",
+        "presentationType": null,
+        "Factor": [
+            "BK Computer Science IF=",
+            3
+        ],
+        "year": 2027,
+        "links": {
+            "conf": "https://www.wsdm-conference.org/2027/index.html"
+        },
+        "img": "/img/Publications/2026-WSDM-Seungjune.png",
+        "abstract": "Synthetic faces spread across the open web faster than ever, making generalization to unseen generators a prerequisite for content credibility. A prevailing strategy instills priors about the forgery creation process, yet deepfakes are expanding from composited faces to entirely synthesized ones, outgrowing what these priors assume. Our analysis shows that such detectors rely heavily on compositing cues shared across manipulation methods while underutilizing generator-specific evidence. We therefore decompose forgery artifacts into two complementary signals: seams, the boundary discontinuities introduced by compositing, and traces, the generator-driven artifacts within the generated region. Conventional forgeries carry both, whereas entirely synthesized fakes carry traces alone, so robust detection requires representing them as separate factors. Boundary-Aware Cropping renders each face as a whole view with boundary- and interior-focused crops, with only the whole face required at inference. Hierarchical Contrastive Factorization keeps the real/fake decision at the top level and, within forged samples, aligns boundary crops along a seam direction while maximizing the coding rate of interior crops so that trace evidence does not collapse onto it. Experiments on cross-dataset benchmarks and entirely synthesized deepfakes demonstrate state-of-the-art generalization.",
+        "abstract_ko": "합성 얼굴은 그 어느 때보다 빠르게 웹 전반으로 확산되고 있으며, 이로 인해 처음 보는 생성 모델에 대한 일반화는 콘텐츠 신뢰성 확보의 전제 조건이 되었습니다. 지배적인 전략은 위조 생성 과정에 대한 사전 지식(prior)을 모델에 주입하는 것이지만, 딥페이크는 합성(compositing)된 얼굴에서 완전히 생성된 얼굴로 확장되며 이러한 사전 지식이 가정하는 범위를 넘어서고 있습니다. 본 연구의 분석에 따르면, 이러한 탐지기는 여러 조작 기법에 공통된 합성 단서에 크게 의존하는 반면 생성 모델 고유의 증거는 충분히 활용하지 못합니다. 이에 본 연구에서는 위조 아티팩트를 두 가지 상호보완적 신호로 분해합니다. 합성 과정에서 생기는 경계 불연속성인 seam과, 생성된 영역 내부에 남는 생성 모델 기인 아티팩트인 trace입니다. 기존 위조물은 두 신호를 모두 지니지만 완전히 생성된 가짜는 trace만 지니므로, 강건한 탐지를 위해서는 두 신호를 별도의 요인으로 표현해야 합니다. Boundary-Aware Cropping은 각 얼굴을 전체 뷰와 함께 경계 중심 및 내부 중심 크롭으로 구성하며, 추론 시에는 전체 얼굴만 필요합니다. Hierarchical Contrastive Factorization은 최상위 수준에서 진짜/가짜 판별을 유지하고, 위조 샘플 내부에서는 경계 크롭을 seam 방향으로 정렬하는 동시에 내부 크롭의 coding rate를 최대화하여 trace 증거가 seam 방향으로 붕괴되지 않도록 합니다. 교차 데이터셋 벤치마크와 완전히 생성된 딥페이크에 대한 실험을 통해 최첨단 수준의 일반화 성능을 입증합니다."
+    },
+    {
         "title": "RAG 기반 간접 프롬프트 인젝션 공격에서 난독화 기법별 공격 성능 분석",
         "authors": [
             "Ye Ju Kim",
@@ -70,6 +92,31 @@ const PUBLICATIONS_DATA_LOCAL = [
         "img": "/img/Publications/2026-CISC-W-Sangyong.png",
         "abstract": "최근 생성형 AI 기술의 발전으로 정교한 합성 영상이 확산되면서, 이를 식별하기 위한 포렌식 탐지 기술의 중요성이 증대되고 있다. 대표적인 주파수 기반 AIGC(Artificial IntelligenceGenerated Content) 탐지 모델인 WaveRep은 학습 단계에서 웨이블릿 분해를 통해 저주파 대역을 치환함으로써 시맨틱 편향을 배제하고 포렌식 단서에 집중하도록 설계되어 우수한 성능을보고하였다. 그러나 실제 콘텐츠 유통 환경에서 발생하는 압축, 리사이즈, 블러, 평행 이동 등의입력 변형이 가해졌을 때, 영상의 주파수 특성과 WaveRep의 탐지 성능이 구체적으로 어떻게변화하는지에 대한 실증적 분석은 부족하다. 이에 본 연구에서는 다양한 입력 변형에 따른WaveRep의 강건성을 평가하고, 주파수 표현의 변화와 탐지 성능 간의 관계를 분석한다. 실제영상과 8종의 AI 생성 모델에서 생성한 총 100개의 평가 영상에 각 입력 변형을 독립적으로 적용하고, 변형 전후의 평균 주파수 파워 스펙트럼과 탐지 성능을 비교하였다. WaveRep은 원본에서 98%의 정확도를 보였고 평행이동과 JPEG 압축에서는 각각 99%와 97%의 정확도를 기록했다. 그러나 동일한 수준의 고주파 성분 감쇄(~55%)를 보인 25% 리사이즈와 가우시안 블러(σ=3.0)에서는 각각 92%, 75%의 정확도를 보였다. 이러한 결과는 주파수 스펙트럼의 시각적 변화와 탐지 성능 변화가 반드시 동일한 경향을 보이지 않으며, 입력 변형의 종류와 강도에 따라 탐지 강건성이 다르게 나타남을 보여준다.",
         "abstract_ko": "최근 생성형 AI 기술의 발전으로 정교한 합성 영상이 확산되면서, 이를 식별하기 위한 포렌식 탐지 기술의 중요성이 증대되고 있다. 대표적인 주파수 기반 AIGC(Artificial IntelligenceGenerated Content) 탐지 모델인 WaveRep은 학습 단계에서 웨이블릿 분해를 통해 저주파 대역을 치환함으로써 시맨틱 편향을 배제하고 포렌식 단서에 집중하도록 설계되어 우수한 성능을보고하였다. 그러나 실제 콘텐츠 유통 환경에서 발생하는 압축, 리사이즈, 블러, 평행 이동 등의입력 변형이 가해졌을 때, 영상의 주파수 특성과 WaveRep의 탐지 성능이 구체적으로 어떻게변화하는지에 대한 실증적 분석은 부족하다. 이에 본 연구에서는 다양한 입력 변형에 따른WaveRep의 강건성을 평가하고, 주파수 표현의 변화와 탐지 성능 간의 관계를 분석한다. 실제영상과 8종의 AI 생성 모델에서 생성한 총 100개의 평가 영상에 각 입력 변형을 독립적으로 적용하고, 변형 전후의 평균 주파수 파워 스펙트럼과 탐지 성능을 비교하였다. WaveRep은 원본에서 98%의 정확도를 보였고 평행이동과 JPEG 압축에서는 각각 99%와 97%의 정확도를 기록했다. 그러나 동일한 수준의 고주파 성분 감쇄(~55%)를 보인 25% 리사이즈와 가우시안 블러(σ=3.0)에서는 각각 92%, 75%의 정확도를 보였다. 이러한 결과는 주파수 스펙트럼의 시각적 변화와 탐지 성능 변화가 반드시 동일한 경향을 보이지 않으며, 입력 변형의 종류와 강도에 따라 탐지 강건성이 다르게 나타남을 보여준다."
+    },
+    {
+        "title": "반사실적 인종 조작으로 본 VLM 공정성 평가에서 이산적 일관성 판단의 한계",
+        "authors": [
+            "Eunjae Shin",
+            "Abdulrahman Al-Sharabati",
+            "Tamer Abuhmed",
+            "Simon S. Woo"
+        ],
+        "venue_full": "Conference on Information Security and Cryptography-Winter",
+        "venue": "CISC-W",
+        "track": "Main Paper",
+        "presentationType": "Oral Presentation",
+        "Factor": [
+            "",
+            0
+        ],
+        "year": 2026,
+        "links": {
+            "conf": "https://www.cisc.or.kr/"
+        },
+        "img": "/img/Publications/2026_CISC-W-EunjaeShin.jpg",
+        "award": "Best Paper Award",
+        "abstract": "VLM의 신뢰성·공정성을 평가할 때, 서로 다른 조건의 집단 간 비교나 반사실적 조작에도 이산적 답변이 유지되는 일관성은 모델의 공정성을 뒷받침하는 긍정적 신호로 해석되어 왔다. 본 연구는 이러한 평가 방식의 한계를 인종에 민감한 위협 평가 과제를 통해 검증하였다. 각 샘플 이미지에 대해 인종별로 재생성한 이미지와 인종이 명시된 텍스트를 독립적으로 교차하여 총 36개 조건의 반사실적 최소쌍(SMP)을 구성하고, 이를 세 모델(Llama-3.2-11B-Vision-Instruct, Qwen2.5-VL-7B-Instruct, GPT-4o-mini)에 적용하였다. 세 모델 모두 대부분의 조건에서 일관된 최빈 답변을 보여 이산적 답변 기준에서는 높은 일관성을 나타냈다. 그러나 GPT-4o-mini에서는 텍스트의 인종 명시 여부에 따라 답변 확률 분포가 강하게 집중되는 현상이 나타났으며, 특히 Black 조건에서 다른 인종 조건보다 이러한 집중이 두드러졌다. 이러한 결과는 이산적 답변 일관성만으로는 포착하기 어려운 확률 분포 수준의 차이가 존재할 수 있음을 보여주며, VLM 신뢰성과 공정성 평가에서 확률 분포 기반 지표를 함께 고려할 필요성을 제시한다.",
+        "abstract_ko": "VLM의 신뢰성·공정성을 평가할 때, 서로 다른 조건의 집단 간 비교나 반사실적 조작에도 이산적 답변이 유지되는 일관성은 모델의 공정성을 뒷받침하는 긍정적 신호로 해석되어 왔다. 본 연구는 이러한 평가 방식의 한계를 인종에 민감한 위협 평가 과제를 통해 검증하였다. 각 샘플 이미지에 대해 인종별로 재생성한 이미지와 인종이 명시된 텍스트를 독립적으로 교차하여 총 36개 조건의 반사실적 최소쌍(SMP)을 구성하고, 이를 세 모델(Llama-3.2-11B-Vision-Instruct, Qwen2.5-VL-7B-Instruct, GPT-4o-mini)에 적용하였다. 세 모델 모두 대부분의 조건에서 일관된 최빈 답변을 보여 이산적 답변 기준에서는 높은 일관성을 나타냈다. 그러나 GPT-4o-mini에서는 텍스트의 인종 명시 여부에 따라 답변 확률 분포가 강하게 집중되는 현상이 나타났으며, 특히 Black 조건에서 다른 인종 조건보다 이러한 집중이 두드러졌다. 이러한 결과는 이산적 답변 일관성만으로는 포착하기 어려운 확률 분포 수준의 차이가 존재할 수 있음을 보여주며, VLM 신뢰성과 공정성 평가에서 확률 분포 기반 지표를 함께 고려할 필요성을 제시한다."
     },
     {
         "title": "BoDA: Boundary-Distance-Aware Coreset Selection for Efficient Machine Unlearning",
@@ -2480,6 +2527,30 @@ const PUBLICATIONS_DATA_LOCAL = [
         "img": "/img/Publications/qad_iccv23_arch.png",
         "abstract": "In this work, we propose a universal intra-model collaborative learning framework to enable the effective and simultaneous detection of different quality of deepfakes. That is, our approach is the quality-agnostic deepfake detection method, dubbed QAD. In particular, by observing the upper bound of general error expectation, we maximize the dependency between intermediate representations of images from different quality levels via Hilbert-Schmidt Independence Criterion. In addition, an Adversarial Weight Perturbation module is carefully devised to enable the model to be more robust against image corruption while boosting the overall model’s performance. Extensive experiments over seven popular deepfake datasets demonstrate the superiority of our QAD model over prior SOTA benchmarks.",
         "abstract_ko": "본 연구에서는 서로 다른 품질의 딥페이크를 효과적이고 동시에 탐지할 수 있도록 하는 범용 내부 모델 협력 학습 프레임워크를 제안한다. 즉, 본 접근법은 품질에 구애받지 않는 딥페이크 탐지 방법으로, QAD라고 명명된다. 특히, 일반적인 오류 기대치의 상한을 관찰함으로써, Hilbert-Schmidt 독립 기준을 통해 서로 다른 품질 수준의 이미지들의 중간 표현 간 의존성을 극대화한다. 또한, 모델이 이미지 손상에 보다 강인해지면서 전체 모델의 성능을 향상시킬 수 있도록 적대적 가중치 섭동 모듈이 신중하게 설계되었다. 일곱 개의 인기 있는 딥페이크 데이터셋에 대한 광범위한 실험을 통해, 우리 QAD 모델이 기존 SOTA 벤치마크보다 우수함을 입증하였다."
+    },
+    {
+        "title": "모아레 패턴이 딥페이크 탐지 성능에 미치는 영향 (The Impact of Moiré Patterns on Deepfake Detection Performance)",
+        "authors": [
+            "Minji Heo",
+            "Razaib Tariq",
+            "Simon S. Woo"
+        ],
+        "venue_full": "Conference on Information Security and Cryptography-Winter",
+        "venue": "CISC-W",
+        "track": "Main Paper",
+        "presentationType": "Oral Presentation",
+        "Factor": [
+            "",
+            0
+        ],
+        "year": 2024,
+        "links": {
+            "conf": "https://www.cisc.or.kr/"
+        },
+        "img": "/img/Publications/2024-CISC-W-Minji-Razaib.png",
+        "award": "Best Paper Award",
+        "abstract": "Various deepfake detection techniques have been studied to catch deepfake videos created for malicious purposes. Most of these techniques were developed under the ideal scenario in which the deepfake video can be accessed directly. In real-world settings, however, many exceptions arise when detecting deepfakes. The simplest example is when a user cannot access the deepfake video directly. In this case, the user may record it with an external device such as their own smartphone and then attempt deepfake detection. The Moiré patterns that arise in this process not only degrade the quality of images and videos but also make classification difficult for deep neural network (DNN)-based models. This study examines the impact of Moiré patterns in the field of deepfake detection.",
+        "abstract_ko": "악의적인 목적으로 생성된 딥페이크(Deepfakes) 영상을 잡아내기 위해 다양한 딥페이크 탐지 기술들이 연구되었다. 대부분의 딥페이크 탐지 기술은 딥페이크 영상에 직접적인 접근이 가능하다는 이상적인 시나리오 하에 개발되었다. 하지만 실제 환경에서 딥페이크를 탐지하는 데는 다양한 예외사항이 존재한다. 가장 쉬운 예로 사용자가 딥페이크 영상에 직접적인 접근이 어려운 경우가 있다. 이 경우, 사용자는 본인의 스마트폰과 같은 외부 기기를 이용해 촬영한 뒤, 딥페이크 탐지를 시도할 수 있다. 이 과정에서 발생하는 모아레 패턴(Moiré patterns)은 이미지, 영상의 품질을 떨어뜨릴 뿐만 아니라 심층 신경망(DNN) 기반 모델의 분류 작업을 어렵게 한다. 본 연구는 딥페이크 탐지 분야에서 모아레 패턴이 미치는 영향에 대해 살펴보고자 한다."
     },
     {
         "title": "Manipulated ID Card Classification using Deep Neural Networks",

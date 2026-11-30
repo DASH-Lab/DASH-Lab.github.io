@@ -3857,6 +3857,68 @@ input:checked+.slider:before {
     }
 }
 
+/* Partner institutions row ("collaboration" field in publications_data.js) */
+.pub-collab {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin: 8px 0 6px;
+}
+
+.pub-collab-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #01579b;
+}
+
+.pub-collab-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pub-collab-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px 3px 4px;
+    border: 1px solid #dbe6f5;
+    border-radius: 9999px;
+    background: #ffffff;
+    color: #1f2937;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    box-shadow: 0 1px 2px rgba(15, 45, 90, 0.06);
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+a.pub-collab-chip:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 3px 8px rgba(1, 87, 155, 0.15);
+    transform: translateY(-1px);
+}
+
+.pub-collab-chip img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 9999px;
+    background: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pub-collab-chip { transition: none; }
+    a.pub-collab-chip:hover { transform: none; }
+}
+
 /* ==========================================================================
    PAGE TRANSITIONS (seamless navigation between pages)
    - Cross-fade between same-site pages via CSS View Transitions

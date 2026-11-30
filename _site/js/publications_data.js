@@ -1,5 +1,64 @@
 const PUBLICATIONS_DATA_LOCAL = [
     {
+        "title": "Evaluating Deepfake Impersonation Defenses Along the Attack Pipeline",
+        "authors": [
+            "Razaib Tariq",
+            "Sangyup Lee",
+            "Priyanka Singh",
+            "Junaid Qadir",
+            "Kiran Ijaz",
+            "Simon S. Woo",
+            "Shahroz Tariq"
+        ],
+        "venue_full": "ACM SIGAPP Symposium on Applied Computing",
+        "venue": "SAC",
+        "track": "AI-enabled Cybersecurity and Privacy for Emerging Systems (ACE)",
+        "presentationType": "Oral Presentation",
+        "Factor": [
+            "BK Computer Science IF=",
+            1
+        ],
+        "year": 2027,
+        "links": {
+            "conf": "https://www.sigapp.org/sac/sac2027/index.php"
+        },
+        "img": "/img/Publications/SAC-Main_2027_Razaib.png",
+        "collaboration": [
+            {
+                "name": "Incheon National University",
+                "name_ko": "인천대학교",
+                "logo": "/img/institutions/inu.png",
+                "url": "https://www.inu.ac.kr/"
+            },
+            {
+                "name": "University of Queensland",
+                "name_ko": "퀸즐랜드 대학교",
+                "logo": "/img/institutions/uq.png",
+                "url": "https://www.uq.edu.au/"
+            },
+            {
+                "name": "Qatar University",
+                "name_ko": "카타르 대학교",
+                "logo": "/img/institutions/qu.png",
+                "url": "https://www.qu.edu.qa/"
+            },
+            {
+                "name": "University of Sydney",
+                "name_ko": "시드니 대학교",
+                "logo": "/img/institutions/usyd.png",
+                "url": "https://www.sydney.edu.au/"
+            },
+            {
+                "name": "CSIRO",
+                "name_ko": "CSIRO",
+                "logo": "/img/institutions/csiro.png",
+                "url": "https://www.csiro.au/"
+            }
+        ],
+        "abstract": "An attacker can join a video call or social VR room with a live deepfake of a trusted colleague and ask for an urgent decision. Deepfake benchmarks score stored clips and do not test whether provenance survives reposting or a flag comes in time. We present MMP-Bench (Multimodal Multi-stage Pipeline Benchmark), a threat model and protocol that scores defenses at five attack stages with preset thresholds, and specify a Persona Provenance Schema for synthetic personas. On DeepSpeak-V2, comparing lip reading with speech recognition and lip synchrony detects 48% of lip-sync fakes of unseen speakers at a 5% false-alarm threshold, more than released detectors, but rarely flags a live switch to a fake. Reposting strips content credentials but not an audio watermark, so a fingerprint lookup flags 96% of false camera-capture claims after sharing and 42% after audio resynthesis, while forged watermarks defeat it, as do borrowed voices unless generators sign and register their output. In VR, motion liveness flags 37.1% of naturally moving impostors within 30 seconds at 3.2% mean false alarms, but misses replayed motion. Adding the lips-speech check to provenance ranks the falsely labeled item first in 64% of simulated queues after resynthesis, against 45% for provenance alone.",
+        "abstract_ko": "공격자는 신뢰받는 동료의 실시간 딥페이크로 화상 회의나 소셜 VR 공간에 참여해 긴급한 결정을 요구할 수 있습니다. 기존 딥페이크 벤치마크는 저장된 영상 클립만 평가하며, 재게시 이후에도 출처 정보가 유지되는지 혹은 경고가 제때 이루어지는지는 검증하지 않습니다. 본 연구는 다섯 단계의 공격 과정에서 사전에 정한 임계값으로 방어 기법을 평가하는 위협 모델이자 평가 프로토콜인 MMP-Bench(Multimodal Multi-stage Pipeline Benchmark)를 제시하고, 합성 페르소나를 위한 Persona Provenance Schema를 정의합니다. DeepSpeak-V2에서 립리딩 결과를 음성 인식 결과 및 입술 동기화와 비교하는 방법은 5% 오경보 임계값에서 처음 보는 화자의 립싱크 위조 영상 48%를 탐지하여 공개된 탐지기보다 높은 성능을 보였지만, 실시간으로 가짜로 전환되는 경우는 거의 탐지하지 못했습니다. 재게시 과정에서 콘텐츠 자격 증명(content credentials)은 제거되지만 오디오 워터마크는 남기 때문에, 지문 조회는 공유 이후 허위 카메라 촬영 주장의 96%, 오디오 재합성 이후 42%를 탐지했습니다. 다만 위조된 워터마크와, 생성기가 출력물에 서명하고 등록하지 않는 한 빌려온 목소리에는 무력화됩니다. VR 환경에서 동작 기반 생체 확인(motion liveness)은 평균 3.2%의 오경보율로 30초 이내에 자연스럽게 움직이는 사칭자의 37.1%를 탐지했지만, 재생된 동작은 놓쳤습니다. 출처 확인에 입술-음성 일치 검사를 더하면, 재합성 이후 시뮬레이션된 검토 대기열의 64%에서 허위 표시된 항목이 1순위로 올라왔으며, 이는 출처 확인만 사용한 경우의 45%보다 높습니다."
+    },
+    {
         "title": "Weighted Contrastive Learning for Robust Audio-Visual Deepfake Detection",
         "authors": [
             "Muhammad Shahid Muneer",

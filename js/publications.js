@@ -54,6 +54,28 @@ function renderPublication(p) {
     const factorHtml = p.Factor && factorText !== "" && factorValue !== 0 ?
         `<tr><td><p class="m-0"><small><b class="text-blue-500">${factorText}${factorValue}</b></small></p></td></tr>` : '';
 
+    // Optional partner institutions: "collaboration": [{ name, name_ko?, logo, url? }, ...]
+    const isKo = typeof DashI18n !== 'undefined' && DashI18n.getLang && DashI18n.getLang() === 'ko';
+    const collabLabel = isKo ? '공동 연구' : 'Collaboration';
+    const collabHtml = Array.isArray(p.collaboration) && p.collaboration.length ? `
+        <tr><td>
+            <div class="pub-collab">
+                <span class="pub-collab-label"><i class="fas fa-handshake"></i>${collabLabel}</span>
+                <div class="pub-collab-list">
+                    ${p.collaboration.map(inst => {
+                        const name = (isKo && inst.name_ko) ? inst.name_ko : inst.name;
+                        const logo = inst.logo
+                            ? `<img src="${webImg(inst.logo)}" onerror="${webImgFallback(inst.logo)}" alt="" loading="lazy" decoding="async">`
+                            : '';
+                        const inner = `${logo}<span>${name}</span>`;
+                        return inst.url
+                            ? `<a class="pub-collab-chip" href="${inst.url}" target="_blank" rel="noopener" title="${name}">${inner}</a>`
+                            : `<span class="pub-collab-chip" title="${name}">${inner}</span>`;
+                    }).join('')}
+                </div>
+            </div>
+        </td></tr>` : '';
+
     const showAbstract = (typeof DashI18n !== 'undefined') ? DashI18n.t('common.showAbstract') : 'Show abstract';
     const abstractText = (typeof DashI18n !== 'undefined')
         ? DashI18n.field(p, 'abstract')
@@ -111,6 +133,7 @@ function renderPublication(p) {
                         ${trackHtml}
                         ${presentationHtml}
                         ${factorHtml}
+                        ${collabHtml}
                         ${abstractHtml}
                     </tbody>
                 </table>

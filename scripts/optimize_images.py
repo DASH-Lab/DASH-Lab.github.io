@@ -41,7 +41,10 @@ def out_path_for(src):
 
 def convert(src):
     dst = out_path_for(src)
-    if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+    # A file copied in on Windows keeps its old modified time but gets a new
+    # creation time (ctime), so compare against whichever is newer.
+    src_time = max(os.path.getmtime(src), os.path.getctime(src))
+    if os.path.exists(dst) and os.path.getmtime(dst) >= src_time:
         return None
     try:
         im = Image.open(src)

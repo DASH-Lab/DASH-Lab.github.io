@@ -37,7 +37,8 @@ const phdStudents = [
     { name: "Tran Van Khoa", dept: "Computer Science & Engineering", interests: "Machine Learning, AI Privacy, Representation Learning", email: "khoa.tr@g.skku.edu", img: "img/member_images/Khoa Tran.jpg", homepage: "https://khoatrv.github.io/" },
     { name: "Tuan V. Nguyen", dept: "Computer Science & Engineering", interests: "Deepfake Generation, Deepfake Detection, PINNs", email: "tuannv99@g.skku.edu", img: "img/member_images/tuannguyen.jpg" },
     { name: "Seungbin Yim", dept: "Computer Science & Engineering", interests: "Time-Series Forcasting, Multi-modal, LLMs", email: "ysb06@g.skku.edu", img: "img/member_images/SeungbinYim.png" },
-    { name: "Samuel Matia", dept: "Computer Science & Engineering", interests: "Graph Machine Unlearning, Agentic Unlearning", email: "smatia@g.skku.edu", img: "img/member_images/SamuelMatia.jpg", link: "https://scholar.google.com/citations?user=55P3_qMAAAAJ&hl=fr&oi=ao", linkedin: "https://www.linkedin.com/in/samuel-matia-4b051125b" }
+    { name: "Samuel Matia", dept: "Computer Science & Engineering", interests: "Graph Machine Unlearning, Agentic Unlearning", email: "smatia@g.skku.edu", img: "img/member_images/SamuelMatia.jpg", link: "https://scholar.google.com/citations?user=55P3_qMAAAAJ&hl=fr&oi=ao", linkedin: "https://www.linkedin.com/in/samuel-matia-4b051125b" },
+    { name: "Girish", dept: "Computer Science & Engineering", interests: "Deepfake, AI Safety & Alignment", email: "girish281003@skku.edu", img: "img/member_images/Girish.jpg", link: "https://scholar.google.com/citations?user=4HIGa7AAAAAJ&hl=en", linkedin: "https://www.linkedin.com/in/girish-b794092a1", github: "https://github.com/gir-ish", homepage: "https://gir-ish.github.io/Portfolio/" }
 ];
 
 const msStudents = [

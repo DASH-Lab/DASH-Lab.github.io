@@ -3,6 +3,8 @@
 // It must be loaded before news.js in your HTML.
 
 const newsData = [
+    { icon: '📄', date: 'Dec 2026', year: 2026, text: 'One paper accepted at AAAI main track of <b>AAAI 2027 (BK IF=4)</b>',
+        text_ko: '<b>AAAI 2027 (BK IF=4)</b> Main Paper 트랙에 논문 1편이 구두 발표로 게재 확정되었습니다'},
     { icon: '📄', date: 'Nov 2026', year: 2026, text: 'One paper accepted at ACE track of <b>ACM SAC 2027 (BK IF=1)</b> as an oral presentation',
         text_ko: '<b>ACM SAC 2027 (BK IF=1)</b> ACE 트랙에 논문 1편이 구두 발표로 게재 확정되었습니다'},
     { icon: '🏆', date: 'Nov 2026', year: 2026, text: 'Won the <b>Best Paper Award at CISC-W 2026</b>',

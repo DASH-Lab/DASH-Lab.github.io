@@ -132,7 +132,7 @@ function renderMembers(data, containerId, defaultRole, showJoinLab = false) {
             </div>
 
             <div class="mt-4 pt-3 border-t border-gray-50 text-center">
-                ${(member.link || member.linkedin || member.homepage) ? `
+                ${(member.link || member.linkedin || member.homepage || member.github) ? `
                 <div class="flex justify-center items-center gap-3 mb-2">
                     ${member.link
             ? `<a href="${member.link}" target="_blank" rel="noopener noreferrer" title="Google Scholar" class="text-blue-600 hover:text-blue-800 transition-colors" aria-label="${member.name} Google Scholar">
@@ -147,6 +147,11 @@ function renderMembers(data, containerId, defaultRole, showJoinLab = false) {
                     ${member.homepage
             ? `<a href="${member.homepage}" target="_blank" rel="noopener noreferrer" title="Homepage" class="text-blue-600 hover:text-blue-800 transition-colors" aria-label="${member.name} Homepage">
                             <i class="fas fa-globe text-sm"></i>
+                       </a>`
+            : ''}
+                    ${member.github
+            ? `<a href="${member.github}" target="_blank" rel="noopener noreferrer" title="GitHub" class="text-blue-600 hover:text-blue-800 transition-colors" aria-label="${member.name} GitHub">
+                            <i class="fab fa-github text-sm"></i>
                        </a>`
             : ''}
                 </div>` : ''}

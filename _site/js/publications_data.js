@@ -1,5 +1,36 @@
 const PUBLICATIONS_DATA_LOCAL = [
     {
+        "title": "FORGED: Learning Forgery Artifacts for Interpretable Deepfake Detection",
+        "authors": [
+            "Muhammad Shahid Muneer",
+            "Minh Binh Le",
+            "Simon S. Woo"
+        ],
+        "venue_full": "The 41st Annual AAAI Conference on Artificial Intelligence 2027",
+        "venue": "AAAI",
+        "track": "Main Paper",
+        "presentationType": null,
+        "Factor": [
+            "BK Computer Science IF=",
+            4
+        ],
+        "year": 2027,
+        "links": {
+            "conf": "https://aaai.org/Conferences/AAAI-27/"
+        },
+        "img": "/img/Publications/FigureAAAI2027-shahid.png",
+        "collaboration": [
+            {
+                "name": "Meta",
+                "name_ko": "Meta",
+                "logo": "/img/institutions/meta.png",
+                "url": "https://about.meta.com/"
+            }
+        ],
+        "abstract": "Abstract: Latest deepfake detection and localization methods either rely on backbones, such as Vision Language Model (VLM) representations, to disentangle dense forgery features or exploit domain-irrelevant fingerprints, such as Upscaling Artifacts (USA). Generally, VLMs offer strong representational knowledge and USA helps model forgery artifacts. But, both lack either the domain-specific forgery signals or fingerprints needed for accurate detection and localization in out-of-domain (OOD) settings or are biased toward non-forgery artifacts. Likewise, boundary-based methods exploit boundary artifacts rather than dense forgeries in complex OOD deepfakes. Most of the existing methods use Grad-CAM visualizations that are difficult for non-expert users to interpret. We propose a forgery-oriented forensic method, FORGED, a two-stage teacher–student network for forgery-targeted representation learning. First, a Forgery Localization Network (FLN) is trained on Variational Autoencoder (VAE) artifacts blended with real images through heuristic masks, yielding synthetic forgery regions that supply explicit supervision for localization. Second, we introduce a multi-stage latent representation formulation that comprises a student encoder-decoder that co-evolves with FLN masks, using reward-based Exponential Moving Average (rEMA) with limited pixel-level supervision while jointly optimizing frequency-domain alignment via frequency-based supervision.",
+        "abstract_ko": "최신 딥페이크 탐지 및 위치 추정 방법은 일반적으로 Vision Language Model(VLM) 표현과 같은 백본을 사용하여 밀집된 위조 특징을 분리하거나 Upscaling Artifacts(USA)와 같은 도메인과 무관한 지문을 활용합니다. 일반적으로 VLM은 강력한 표현 지식을 제공하고 USA는 모델의 위조 아티팩트를 돕지만, 둘 다 도메인 특화 위조 신호나 OOD 환경에서 정확한 탐지 및 위치 추정을 위해 필요한 지문이 부족하거나 비위조 아티팩트에 편향되어 있습니다. 마찬가지로 경계 기반 방법은 복잡한 OOD 딥페이크에서 밀집된 위조보다는 경계 아티팩트를 활용합니다. 대부분의 기존 방법은 Grad-CAM 시각화를 사용하며, 이는 비전문가가 해석하기 어렵습니다. 본 연구에서는 FORGED라는 위조 지향 포렌식 방법을 제안하며, 이는 위조 대상 표현 학습을 위한 2단계 교사-학생 네트워크입니다. 첫째, Forgery Localization Network(FLN)는 휴리스틱 마스크를 통해 실제 이미지와 혼합된 Variational Autoencoder(VAE) 아티팩트에서 학습되어 위치 추정을 위한 명시적 감독을 제공하는 합성 위조 영역을 생성합니다. 둘째, 우리는 FLN 마스크와 함께 공동 진화하는 학생 인코더-디코더를 포함하는 다단계 잠재 표현 공식화를 도입하며, 제한된 픽셀 수준 감독과 함께 보상 기반 Exponential Moving Average(rEMA)를 사용하고 주파수 기반 감독을 통해 주파수 도메인 정렬을 공동 최적화합니다."
+    },
+    {
         "title": "Evaluating Deepfake Impersonation Defenses Along the Attack Pipeline",
         "authors": [
             "Razaib Tariq",

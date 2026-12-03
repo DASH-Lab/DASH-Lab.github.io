@@ -6,7 +6,7 @@ const PUBLICATIONS_DATA_LOCAL = [
             "Minh Binh Le",
             "Simon S. Woo"
         ],
-        "venue_full": "The 41st Annual AAAI Conference on Artificial Intelligence 2027",
+        "venue_full": "The 41st Annual AAAI Conference on Artificial Intelligence",
         "venue": "AAAI",
         "track": "Main Paper",
         "presentationType": null,

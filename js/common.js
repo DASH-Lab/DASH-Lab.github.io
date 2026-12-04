@@ -648,6 +648,16 @@ function markLangGreetingShown() {
     } catch (e) { /* ignore */ }
 }
 
+/** True once the visitor has picked a language (greeting, navbar toggle, or ?lang=). Persists across sessions. */
+function hasStoredLangChoice() {
+    try {
+        const v = localStorage.getItem('dash-lang');
+        return v === 'en' || v === 'ko';
+    } catch (e) {
+        return false;
+    }
+}
+
 /** Fired when the session language prompt closes (or was already done). Home join modal listens. */
 function notifyLangGreetingClosed() {
     try {
@@ -664,7 +674,7 @@ function notifyLangGreetingClosed() {
  */
 function initLangGreeting() {
     if (document.getElementById('dash-lang-greeting')) return;
-    if (hasLangGreetingBeenShown()) {
+    if (hasLangGreetingBeenShown() || hasStoredLangChoice()) {
         notifyLangGreetingClosed();
         return;
     }

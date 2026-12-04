@@ -47,11 +47,11 @@ const msStudents = [
 
     { name: "JongU Park", dept: "Computer Science & Engineering", interests: "Time Series Anomaly Detection", email: "jongu.park@g.skku.edu", img: "img/member_images/JonguPark.jpg" },
     { name: "Seungwon Jeong", dept: "Computer Science & Engineering", interests: "Time Series Anomaly Detection & Forecasting, Speech Recognition & Synthesis", email: "bbiqaa123@g.skku.edu", img: "img/member_images/SeungwonJeong.png" },
-    { name: "Ye Ju Kim", dept: "Artificial Intelligence", interests: "Computer Vision", email: "ekdtj117@g.skku.edu", img: "img/member_images/YeJuKim.jpg" },
+    { name: "Ye Ju Kim", dept: "Artificial Intelligence", interests: "LLMs, Agentic AI", email: "ekdtj117@g.skku.edu", img: "img/member_images/YeJuKim.jpg" },
     { name: "Jonghan Lee", dept: "Computer Science & Engineering", interests: "Computer Vision", email: "mailto:jhlee22@g.skku.edu", img: "img/member_images/JonghanLee.jpg" },
-    { name: "Minju Song", dept: "Artificial Intelligence", interests: "Computer Vision", email: "songjudy@g.skku.edu", img: "img/member_images/MinjuSong.jpg" },
+    { name: "Minju Song", dept: "Artificial Intelligence", interests: "LLMs, Agentic AI", email: "songjudy@g.skku.edu", img: "img/member_images/MinjuSong.jpg" },
     { name: "Sorin Yoo", dept: "Artificial Intelligence", interests: "Computer Vision", email: "solin0601@g.skku.edu", img: "img/member_images/SorinYoo.png" },
-    { name: "Talha Ahmed", dept: "Computer Science & Engineering", interests: "Computer Vision, Generative Models, Deepfake Detection, AI Safety", email: "talahmed2000@g.skku.edu", img: "img/member_images/talha_ahmed.png" },
+    { name: "Talha Ahmed", dept: "Computer Science & Engineering", interests: "Computer Vision, Generative Models, Deepfake Detection, AI Safety", email: "talahmed2000@g.skku.edu", img: "img/member_images/talha_ahmed.png", link: "https://scholar.google.com/citations?user=rd9d1usAAAAJ&hl=en", linkedin: "https://www.linkedin.com/in/talha-ahmed-688b66273/", github: "https://www.linkedin.com/in/talha-ahmed-688b66273/", homepage: "https://talhaahmed86402.github.io/" },
 ];
 
 const unsergraduatedStudents = [

@@ -56,6 +56,7 @@ const msStudents = [
 
 const unsergraduatedStudents = [
     { name: "Junwoo Lee", dept: null, interests: "Computer Vision", email: "juneejun6086@gmail.com", img: "img/member_images/JunwooLee.jpg" },
+    { name: "Dain Hong", dept: null, interests: "AI safety", email: "dain@skku.edu", img: "img/member_images/DainHong.png" }
 ];
 const masterSupervision = [
     { name: "경윤영", major: "Applied Data Science (데이터사이언스)", employment: "Samsung Display AI팀", topic: "Anomaly Detection" },

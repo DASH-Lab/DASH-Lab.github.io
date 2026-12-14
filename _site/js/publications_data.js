@@ -100,7 +100,7 @@ const PUBLICATIONS_DATA_LOCAL = [
         "venue_full": "The 20th ACM International Conference on Web Search and Data Mining",
         "venue": "WSDM",
         "track": "Main Paper",
-        "presentationType": null,
+        "presentationType": "Poster Presentation",
         "Factor": [
             "BK Computer Science IF=",
             3

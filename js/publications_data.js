@@ -1,5 +1,27 @@
 const PUBLICATIONS_DATA_LOCAL = [
     {
+        "title": "Part-Level Self-Blending: Region Ground Truth by Construction for Deepfake Detection",
+        "authors": [
+            "Razaib Tariq",
+            "Simon S. Woo"
+        ],
+        "venue_full": "International Conference on Learning Representations",
+        "venue": "ICLR",
+        "track": "Main Paper",
+        "presentationType": "Poster Presentation",
+        "Factor": [
+            "",
+            0
+        ],
+        "year": 2027,
+        "links": {
+            "conf": "https://iclr.cc/Conferences/2027"
+        },
+        "img": "/img/Publications/ICLR-2027-Razaib.png",
+        "abstract": "Deepfake detectors produce a single real-or-fake score and therefore cannot indicate which part of a face was manipulated. We show that the score itself misses such edits. Each of eighteen published detectors is at or near chance when a manipulation is confined to a small facial region and at chance on a single eye (worse-eye AUC 0.48–0.55). We attribute the gap to the training signal, since self-blending, the most common method of synthesizing training fakes, blends the whole face and therefore provides no information about where the manipulation lies. We introduce Part-Level Self-Blending (P-SBI), which confines each synthetic blend to one named facial region, namely a single part, such as the left eye, or a small group of parts, such as the mouth, drawn from a fixed set of twelve that together cover every part of the face. Because the region is chosen at synthesis time, its mask is exact, and the same construction both trains a per-region prediction head and measures the region sensitivity of any detector. The verdict and the localization map need no anatomical input at test time, and only the per-region scores are read on a parser’s regions. With a DINOv3-H+ backbone adapted on under one percent of its weights, our detector, PARTAWARE, acquires a region sensitivity none of the eighteen has (coverage 0.847 over three seeds, against 0.587–0.676 for all eighteen) at no cost to the properties the field already measures, reaching cross-dataset transfer 0.980 AUC and robustness to twenty-one corruption conditions 0.960 in distribution and 0.931 zero-shot, each at or above the strongest published detector. Removing P-SBI from the same backbone isolates the effect. Over three seeds, transfer falls only to 0.969 while coverage falls from 0.847 to 0.657, back into the published band. The lead also holds on diffusion-inpainted edits from two independent generators, whose region truth does not come from our construction.",
+        "abstract_ko": "딥페이크 탐지기는 진짜/가짜를 나타내는 단일 점수만 출력하므로 얼굴의 어느 부분이 조작되었는지 알려 주지 못합니다. 본 연구는 이 점수 자체가 그러한 편집을 놓친다는 점을 보입니다. 공개된 18개 탐지기는 조작이 작은 얼굴 영역에 국한되면 우연 수준 또는 그에 가까운 성능을 보이며, 한쪽 눈만 조작된 경우에는 우연 수준입니다(더 나쁜 쪽 눈 기준 AUC 0.48–0.55). 이러한 격차의 원인은 학습 신호에 있습니다. 학습용 가짜를 합성하는 가장 일반적인 방법인 self-blending은 얼굴 전체를 블렌딩하므로 조작이 어디에 있는지에 대한 정보를 제공하지 않습니다. 본 연구는 각 합성 블렌드를 하나의 이름 붙은 얼굴 영역으로 한정하는 Part-Level Self-Blending(P-SBI)을 제안합니다. 영역은 왼쪽 눈과 같은 단일 부위 또는 입과 같은 소규모 부위 묶음이며, 얼굴 전체를 빠짐없이 덮는 12개의 고정된 집합에서 선택됩니다. 영역이 합성 시점에 정해지므로 마스크가 정확하고, 같은 구성으로 영역별 예측 헤드를 학습하는 동시에 임의의 탐지기의 영역 민감도를 측정할 수 있습니다. 판정과 위치 지도는 테스트 시 해부학적 입력이 필요하지 않으며, 파서가 제공한 영역에 대해서는 영역별 점수만 읽습니다. 가중치의 1% 미만만 적응시킨 DINOv3-H+ 백본을 사용한 본 탐지기 PARTAWARE는 기존 18개 탐지기 중 어느 것도 갖지 못한 영역 민감도를 확보하며(세 시드 평균 coverage 0.847, 18개 탐지기는 0.587–0.676), 기존에 측정되던 특성에서는 손실이 없습니다. 교차 데이터셋 전이 0.980 AUC, 21개 왜곡 조건에 대한 강건성은 분포 내 0.960, 제로샷 0.931로, 모두 가장 강력한 기존 탐지기와 같거나 그 이상입니다. 같은 백본에서 P-SBI를 제거하면 효과를 분리할 수 있으며, 세 시드 평균 전이는 0.969로 소폭 하락하는 데 그치지만 coverage는 0.847에서 0.657로 떨어져 기존 탐지기 범위로 돌아갑니다. 이러한 우위는 영역 정답이 본 구성에서 나오지 않는 두 개의 독립 생성기로 만든 확산 기반 인페인팅 편집에서도 유지됩니다."
+    },
+    {
         "title": "FORGED: Learning Forgery Artifacts for Interpretable Deepfake Detection",
         "authors": [
             "Muhammad Shahid Muneer",
